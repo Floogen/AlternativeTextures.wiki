@@ -37,5 +37,18 @@ For textures that have a `Type` of `Bush`: `ItemName` should match exactly to on
 Valid `ItemName` for `Bush` types:
 * Tea
 
+&nbsp;
+## Tree Item Names
+For textures that have a `Type` of `Tree`: `ItemName` should match exactly to one of the below values.
+
+Valid `ItemName` for `Tree` types:
+* Oak
+* Maple
+* Pine
+* Mahogany
+* Mushroom
+* Palm_1
+* Palm_2
+
 ## Exceptions
-For items that don't have a `Type` of `Craftable`, there are some e
+...

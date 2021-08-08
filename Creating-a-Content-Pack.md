@@ -12,7 +12,7 @@ The concept for adding a new texture variation is very similar to replacing a te
 
     a. The name of the folder(s) under `Textures` don't matter, but it is recommended to use the object's name for clarity.
 5. Create a `texture.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack).
-6. Create a `texture.png` under the same sub-folder.
+6. Create a `texture.png` under the same sub-folder. This image file should be a modified version of the object's existing sprite.
 
 ***
 # Structure

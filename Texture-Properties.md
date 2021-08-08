@@ -9,3 +9,5 @@ Some `ItemName` examples:
 * Cask
 * Chest
 * Stone Chest
+
+## Exceptions

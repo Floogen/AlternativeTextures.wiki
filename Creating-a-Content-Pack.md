@@ -107,3 +107,20 @@ Property |  | Description | Default
     a. Sunflowers would have a `TextureWidth` of 96 and a `TextureHeight` of 32.<br/>
     b. Mini-Obelisks would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
     c. Apple Sapling would have a `TextureWidth` of 432 and a `TextureHeight` of 80.<br/>
+
+### Basic example
+This is a simple `texture.json`, which adds a two texture variations for the Sunflower object.
+
+```jsonc
+{
+  "ItemName": "Sunflower Seeds",
+  "Type": "Crop",
+  "TextureWidth": 96,
+  "TextureHeight": 32,
+  "Variations": 2
+}
+```
+
+The corresponding `texture.png`
+
+![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Sunflower/texture.png)

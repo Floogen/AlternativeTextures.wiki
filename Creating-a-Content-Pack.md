@@ -30,7 +30,8 @@ An Alternative Textures content pack consists of the following structure:
 ```
 
 If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
-<br/><br/>
+
+&nbsp;
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[AT] Example Pack`.
 
@@ -51,7 +52,8 @@ It is important to note that the `manifest.json` file must contain the following
 ```
 
 **Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Alternative Textures [found here](https://github.com/Floogen/AlternativeTextures/blob/2552e036243ffad47bde487e7b37b26c50a98086/AlternativeTextures/Properties/AssemblyInfo.cs#L35).
-<br/><br/>
+
+&nbsp;
 # Creating Textures
 
 ### The folder structure
@@ -67,7 +69,8 @@ After creating the `Textures` folder you'll want to create a sub-folder **for ev
     │
     └── StoneChest
 ```
-<br/><br/>
+
+&nbsp;
 ## Adding texture variation
 To add an alternative texture to your content pack, the framework requires a `texture.json` under each sub-folder of `Textures`.
 

@@ -30,7 +30,7 @@
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types
 
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
-[bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
+[bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#bush-item-names
 [craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names
 [crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#crop-item-names
 [fruit_tree_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names

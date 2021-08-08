@@ -103,7 +103,7 @@ Property |  | Description | Default
 `Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | 
 `ManualVariations` | **Optional** | Overrides `Variations`<br/>[See this page for more details]()  | `N/A`
 
-1. <a name="dimensions">`TextureWidth` and `TextureHeight` require the dimensions of the item being replaced, which may not exactly match the width of height of `texture.png`.</a><br/>
+1. <a name="dimensions">`TextureWidth` and `TextureHeight` require the dimensions of the _item being replaced_, which may not exactly match the width of height of `texture.png`.</a><br/>
     a. Sunflowers would have a `TextureWidth` of 96 and a `TextureHeight` of 32.<br/>
     b. Mini-Obelisks would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
     c. Apple Sapling would have a `TextureWidth` of 432 and a `TextureHeight` of 80.<br/>

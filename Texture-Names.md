@@ -2,6 +2,13 @@ Different `ItemName` values are expected depending on the given `Type` value.
 
 This page breakdowns each `Type` with their expected `ItemName` values.
 
+## Bush Item Names
+For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.
+
+Valid `ItemName` for `Bush` types:
+* Tea
+
+&nbsp;
 ## Craftable Item Names
 For textures that have a `Type` of `Craftable`: `ItemName` should match exactly to the **item's name**, which are listed here under [Data](https://stardewvalleywiki.com/Modding:Big_craftables_data#Raw_data).
 
@@ -22,6 +29,15 @@ Some `ItemName` examples:
 * Bean Starter
 
 &nbsp;
+## Fruit Tree Item Names
+For textures that have a `Type` of `FruitTree`: `ItemName` should match exactly to the **sapling's name**, which are listed here under [Objects](https://stardewvalleywiki.com/Modding:Object_data).
+
+Some `ItemName` examples:
+* Apple Sapling
+* Pomegranate Sapling
+* Orange Sapling
+
+&nbsp;
 ## Giant Crop Item Names
 For textures that have a `Type` of `GiantCrop`: `ItemName` should match exactly to the **product's name**, which are listed here under [Objects](https://stardewvalleywiki.com/Modding:Object_data).
 
@@ -31,11 +47,11 @@ Some `ItemName` examples:
 * Pumpkin
 
 &nbsp;
-## Bush Item Names
-For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.
+## Grass Item Names
+For textures that have a `Type` of `Grass`: `ItemName` should match exactly to one of the below values.
 
-Valid `ItemName` for `Bush` types:
-* Tea
+Valid `ItemName` for `Grass` types:
+* Grass
 
 &nbsp;
 ## Tree Item Names

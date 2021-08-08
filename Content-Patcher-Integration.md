@@ -59,7 +59,7 @@ Example of a `content.json` with various conditions:
 }
 ```
 
-### The Custom Companions token
+### The Alternative Textures token
 Notice the `"Target"` property is set to: `{{PeacefulEnd.AlternativeTextures/Companions:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk_Summer}}`
 
 This is the dynamic token created by the framework to enable Content Patcher to target a `texture.png`. In this particular example, the Alternative Textures token is targeting the `ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk` summer texture (from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/MiniObelisk)).

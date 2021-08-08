@@ -1,4 +1,4 @@
-# ItemName Property
+# Item Name Property
 The `ItemName` property is used in conjunction with `Type` to determine which object to give alternative textures.
 
 Different 

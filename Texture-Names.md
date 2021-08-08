@@ -54,6 +54,16 @@ Valid `ItemName` for `Grass` types:
 * Grass
 
 &nbsp;
+## Resource Clump Item Names
+For textures that have a `Type` of `ResourceClump`: `ItemName` should match exactly to one of the below values.
+
+Valid `ItemName` for `Tree` types:
+* Stump
+* Log
+* Meteor
+* Boulder
+
+&nbsp;
 ## Tree Item Names
 For textures that have a `Type` of `Tree`: `ItemName` should match exactly to one of the below values.
 

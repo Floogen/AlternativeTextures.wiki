@@ -29,5 +29,4 @@ An Alternative Textures content pack consists of the following structure:
         └── texture.json
 ```
 
-<br/>
 If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).

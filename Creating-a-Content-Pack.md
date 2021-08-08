@@ -1,6 +1,6 @@
 A content pack for Alternative Textures (AT) allows for texture variation for most placeable objects.
 
-These content packs are compatible with other AT content packs, meaning multiple packs can modify the same object (e.g. multiple AT content packs can offer alternative textures for the Mini-Obelisk object).
+These content packs are compatible with other AT content packs, meaning multiple packs can modify the same object (e.g. multiple AT content packs can offer alternative textures for the [Mini-Obelisk](https://stardewvalleywiki.com/Mini-Obelisk) object).
 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.

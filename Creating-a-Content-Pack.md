@@ -10,7 +10,7 @@ The concept for adding a new texture variation is very similar to replacing a te
 3. Create a `Textures` folder, add it under the content pack's main folder.
 4. Create a sub-folder under `Textures` with the name of the object
 
-    a. The name of the folder(s) under `Textures` don't matter, but it is recommended to use the object's name for clarity.
+    a. The name of the folder(s) under `Textures` do not matter, but it is recommended to use the object's name for clarity.
 5. Create a `texture.json` under the created sub-folder, using the required fields [found here](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack).
 6. Create a `texture.png` under the same sub-folder. 
 

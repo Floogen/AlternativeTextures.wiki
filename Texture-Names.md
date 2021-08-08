@@ -1,4 +1,3 @@
-# Item Name Property
 Different `ItemName` values are expected depending on the given `Type` value. This page breakdowns each `Type` with their expected `ItemName` values.
 
 &nbsp;

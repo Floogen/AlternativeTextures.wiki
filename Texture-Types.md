@@ -5,7 +5,7 @@ It is used in conjunction with the `ItemName` property in order assign the textu
 These are the current supported `Types` values:
 Property | Description
 ------------ | -------------
-`Craftable` | [Placeable big craftables](https://stardewvalleywiki.com/Crafting).
+`Craftable` | [Placeable Craftables](https://stardewvalleywiki.com/Crafting), such as [Fences](https://stardewvalleywiki.com/Crafting#Fences).
 `Grass` | [Grass](https://stardewvalleywiki.com/Grass).
 `Tree` | [Trees](https://stardewvalleywiki.com/Trees).
 `FruitTree` | [Fruit Trees](https://stardewvalleywiki.com/Fruit_Trees).

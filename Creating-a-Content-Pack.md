@@ -101,7 +101,7 @@ Property |  | Description | Default
 `Seasons` | **Optional** | The specific seasons for the textures to appear (leaving blank will allow for all seasons)<br/>[See this page for more details]() | `[]`
 `TextureWidth` <sup>[1](#dimensions)</sup> | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`
 `TextureHeight` <sup>[1](#dimensions)</sup> | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
-`Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | 
+`Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | `1`
 `ManualVariations` | **Optional** | Overrides `Variations`<br/>[See this page for more details]()  | `N/A`
 
 1. <a name="dimensions">`TextureWidth` and `TextureHeight` require the dimensions of the _item being replaced_, which may not exactly match the width of height of `texture.png`.</a><br/>

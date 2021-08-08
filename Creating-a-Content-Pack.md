@@ -67,3 +67,23 @@ After creating the `Textures` folder you'll want to create a sub-folder **for ev
     │
     └── StoneChest
 ```
+<br/><br/>
+## Adding texture variation
+To add an alternative texture to your content pack, the framework requires a `texture.json` under each sub-folder of `Textures`.
+
+For example: 
+```
+.
+└── Textures
+    ├── Poppy
+    │   ├── texture.json
+    │   └── texture.png
+    │
+    ├── MiniObelisk
+    │   ├── texture.json
+    │   └── texture.png
+    │
+    └── StoneChest
+        ├── texture.json
+        └── texture.json
+```

@@ -1,5 +1,5 @@
 # Overview
-* [Creating a Basic Content Pack][basic]
+* [Creating a Content Pack][content_pack]
 
 # SMAPI Commands
 * [Reloading Textures][smapi_reload]
@@ -11,7 +11,7 @@
   * [Manual Variations][manual_variations]
 * [Frequently Asked Questions][faq]
 
-[basic]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Basic-Content-Pack
+[content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types

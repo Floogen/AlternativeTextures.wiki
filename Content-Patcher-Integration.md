@@ -35,6 +35,19 @@ Example of a `content.json` with various conditions:
 ```jsonc
 {
   "Format": "1.22.0",
+  "DynamicTokens": [
+    {
+      "Name": "RandomY",
+      "Value": "0"
+    },
+    {
+      "Name": "RandomY",
+      "Value": "32",
+      "When": {
+        "Query: {{Random: true, false |key={{Time}} }} = true": true
+      }
+    }
+  ],
   "Changes": [
     {
       "LogName": "Test AT Modification",

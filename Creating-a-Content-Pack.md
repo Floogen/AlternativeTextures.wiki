@@ -30,3 +30,24 @@ An Alternative Textures content pack consists of the following structure:
 ```
 
 If this is your first time creating a content pack, it may be useful to read the [Stardew Valley Wiki for creating a content pack](https://stardewvalleywiki.com/Modding:Content_packs).
+
+# First Steps
+The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[AT] Example Pack`.
+
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/AlternativeTextures/blob/098e957e5861c4e456cdec2d57fc513a8ce41c5c/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/manifest.json) as a reference.
+
+For example:
+```
+[AT] Example Pack
+└──  manifest.json
+```
+<br/><br/>
+It is important to note that the `manifest.json` file must contain the following for it to be a content pack by Alternative Textures:
+```json
+"ContentPackFor": {
+    "UniqueID": "PeacefulEnd.AlternativeTextures",
+    "MinimumVersion": "USE.LATEST.VERSION"
+}
+```
+
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Alternative Textures [found here](https://github.com/Floogen/AlternativeTextures/blob/2552e036243ffad47bde487e7b37b26c50a98086/AlternativeTextures/Properties/AssemblyInfo.cs#L35).

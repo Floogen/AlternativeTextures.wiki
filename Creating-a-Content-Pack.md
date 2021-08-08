@@ -98,6 +98,7 @@ Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the item, which **must match exactly** to the item's name)<br/>**For crops and saplings:** Use the seed's name (e.g. Bean Starter, Poppy Seeds, Apple Sapling) | `N/A`
 `Type` | **Required** | The type of the item (e.g. `Crop` for crops, `Craftable` for chests)<br/>[See this page for more details]() | `N/A`
+`Seasons` | **Optional** | The specific seasons for the textures to appear (leaving blank will allow for all seasons)<br/>[See this page for more details]() | `[]`
 `TextureWidth` <sup>[1](#dimensions)</sup> | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`
 `TextureHeight` <sup>[1](#dimensions)</sup> | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
 `Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | 
@@ -125,4 +126,68 @@ The corresponding `texture.png`
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Sunflower/texture.png)
 
-**Note:** You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`.
+You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`. 
+
+In this example, each texture variation has a ~33% chance of occurring (one third for each of the two variations and one third for the default game texture).
+
+## Using seasons
+The optional `Seasons` property accepts an array of season names. If specified, the framework will limit the texture's appearance to only occur during those specified seasons. This is useful if you want to display different textures for different seasons, such as with fences.
+
+If your content pack does not have a match to a season (and you specified other seasons for the object), the framework will display the default vanilla texture.
+
+For example, consider the following summer texture variation:
+```jsonc
+{
+  "ItemName": "Apple Sapling",
+  "Type": "FruitTree",
+  "Seasons": ["Summer"],
+  "TextureWidth": 432,
+  "TextureHeight": 80,
+  "Variations": 2
+}
+```
+
+In the above example, the framework would only use that texture if the sapling was planted during the summer (and if it was picked from the available pool of apple sapling summer textures).
+
+Once the season becomes fall, the framework will temporarily revert it back to the vanilla texture until the summer season reoccurs.
+
+However, you included _another_ apple sapling texture variation within the same content pack like so:
+```jsonc
+{
+  "ItemName": "Apple Sapling",
+  "Type": "FruitTree",
+  "Seasons": ["Spring", "Fall", "Winter"],
+  "TextureWidth": 432,
+  "TextureHeight": 80,
+  "Variations": 2
+}
+```
+
+The framework would then utilize those texture variations when the seasons changed from summer, instead of the default vanilla textures.
+
+## Using manual variations
+You'll notice the sunflower example used the `Variation` property with a given value of 2 with an even chance of occurring for any of the variations.
+
+If you want to give each texture variation a different chance of occurring, then you can utilize the `ManualVariation` property like so:
+```jsonc
+{
+  "ItemName": "Sunflower Seeds",
+  "Type": "Crop",
+  "TextureWidth": 96,
+  "TextureHeight": 32,
+  "ManualVariations": [
+    {
+      "Id": -1, // Note: -1 is the default vanilla texture. It is not required, but it allows better control of when the vanilla texture appears
+      "ChanceWeight": 0.9
+    },
+    {
+      "Id": 0,
+      "ChanceWeight": 0.1
+    },
+    {
+      "Id": 1,
+      "ChanceWeight": 0.5
+    }
+  ]
+}
+```

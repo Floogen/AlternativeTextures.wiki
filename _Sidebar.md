@@ -5,7 +5,13 @@
 # Texture Properties
 * [Texture Names][names]
   * [Bush][bush_names]
-  * [Craftables][craftable_names]
+  * [Craftable][craftable_names]
+  * [Crop][crop_names]
+  * [FruitTree][fruit_tree_names]
+  * [GiantCrop][giant__crop_names]
+  * [Grass][craftable_names]
+  * [ResourceClump][craftable_names]
+  * [Tree][craftable_names]
 * [Texture Types][types]
 * [Seasons][seasons]
 * [Manual Variations][manual_variations]
@@ -26,6 +32,9 @@
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
 [bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
 [craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names
+[crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#crop-item-names
+[fruit_tree_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names
+[giant__crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#giant-crop-item-names
 
 [seasons]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons
 [manual_variations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations

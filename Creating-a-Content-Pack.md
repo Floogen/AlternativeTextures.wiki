@@ -191,3 +191,5 @@ If you want to give each texture variation a different chance of occurring, then
   ]
 }
 ```
+
+**Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.

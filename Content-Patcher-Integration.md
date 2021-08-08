@@ -75,4 +75,4 @@ When using Content Patcher to make changes to a `texture.png`, there are a few t
 #### Update rates
 The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field.
 
-The `OnTimeChange` is not supported for the `Update` field.
+The `OnTimeChange` **is not supported** for the `Update` field.

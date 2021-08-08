@@ -4,6 +4,8 @@
 
 # Texture Properties
 * [Texture Names][names]
+  * [Bush][bush_names]
+  * [Craftables][craftable_names]
 * [Texture Types][types]
 * [Seasons][seasons]
 * [Manual Variations][manual_variations]
@@ -20,7 +22,11 @@
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types
+
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
+[bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
+[craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names
+
 [seasons]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons
 [manual_variations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations
 [faq]: https://github.com/Floogen/AlternativeTextures/wiki/FAQ

@@ -31,7 +31,7 @@ An example `manifest.json` for a Content Patcher content pack:
 ### Making Texture Changes
 To start making changes to the `texture.png`, you'll need to create a `content.json` file. This file is utilized by Content Patcher to detect which changes the content pack wants to make.
 
-Example of a `content.json` which replaces the first variation in `textures.png` with a random texture from `test_replacement.png`:
+Example of a `content.json` which replaces the first variation in `textures.png` with a texture from `test_replacement.png`:
 ```jsonc
 {
   "Format": "1.22.0",

@@ -30,5 +30,12 @@ Some `ItemName` examples:
 * Cauliflower
 * Pumpkin
 
+&nbsp;
+## Bush Item Names
+For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.
+
+Valid `ItemName` for `Bush` types:
+* Tea
+
 ## Exceptions
 For items that don't have a `Type` of `Craftable`, there are some e

@@ -1,1 +1,15 @@
-...
+The `Type` is a required property that defines how an alternative texture is to be processed.
+
+It is used in conjunction with the `ItemName` property in order assign the texture variation to the correct objects. 
+
+These are the current supported `Types` values:
+Property | Description
+------------ | -------------
+`Craftable` | [Placeable big craftables](https://stardewvalleywiki.com/Crafting).
+`Grass` | [Grass](https://stardewvalleywiki.com/Grass).
+`Tree` | [Trees](https://stardewvalleywiki.com/Trees).
+`FruitTree` | [Fruit Trees](https://stardewvalleywiki.com/Fruit_Trees).
+`Crop` | [Crops](https://stardewvalleywiki.com/Crops).
+`GiantCrop` | [Giant Crops](https://stardewvalleywiki.com/Crops#Giant_Crops).
+`ResourceClump` | [Large Stumps](https://stardewvalleywiki.com/Large_Stump), [Logs](https://stardewvalleywiki.com/Large_Log) and [Meteors](https://stardewvalleywiki.com/Random_Events#Meteorite).
+`Bush` | [Tea Bush](https://stardewvalleywiki.com/Tea_Bush).

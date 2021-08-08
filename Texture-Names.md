@@ -75,6 +75,3 @@ Valid `ItemName` for `Tree` types:
 * Mushroom
 * Palm_1
 * Palm_2
-
-## Exceptions
-...

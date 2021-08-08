@@ -193,3 +193,8 @@ If you want to give each texture variation a different chance of occurring, then
 ```
 
 **Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.
+
+# Next Step
+If you're looking for examples, see the [examples page](https://github.com/Floogen/AlternativeTextures/wiki/Examples).
+
+If you'd like to utilize [Content Patcher](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#what-is-content-patcher) to modify the `texture.png` based on conditions, see [Content Patcher integration](https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration).

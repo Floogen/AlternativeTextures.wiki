@@ -96,13 +96,14 @@ The file `texture.json` determines what object to give alternative textures and 
 An overview of the required properties for `texture.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Name` | **Required** | Name of the item, which **must match exactly** to the item's name)<br/>**For crops:** Use the seed's name (e.g. Bean Starter, Poppy Seeds) | `N/A`
+`Name` | **Required** | Name of the item, which **must match exactly** to the item's name)<br/>**For crops and saplings:** Use the seed's name (e.g. Bean Starter, Poppy Seeds, Apple Sapling) | `N/A`
 `Type` | **Required** | The type of the item (e.g. `Crop` for crops, `Craftable` for chests)<br/>[See this page for more details]() | `N/A`
-`TextureWidth` | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`
-`TextureHeight` | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
+`TextureWidth` <sup>[1](#dimensions)</sup> | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`
+`TextureHeight` <sup>[1](#dimensions)</sup> | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
 `Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | 
 `ManualVariations` | **Optional** | Overrides `Variations`<br/>[See this page for more details]()  | `N/A`
 
-1. <a name="tileSheetPath">`TileSheetPath` is only required if you're using an existing game asset (such as `"Characters\\Monsters\\Bat"`).</a>
-2. <a name="uniformAnimation">`UniformAnimation` is only required if you're **not planning to use the four directional animations**. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) section for more details.</a>
-3. <a name="frameValues">These properties are only required if you're **not using** `ManualFrames`. See the [Animating](https://github.com/Floogen/CustomCompanions/wiki/Companion-Properties#animation-properties) section for more details.</a>
+1. <a name="dimensions">`TextureWidth` and `TextureHeight` require the dimensions of the item being replaced, which may not exactly match the width of height of `texture.png`.</a><br/>
+    a. Sunflowers would have a `TextureWidth` of 96 and a `TextureHeight` of 32.<br/>
+    b. Mini-Obelisks would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
+    c. Apple Sapling would have a `TextureWidth` of 432 and a `TextureHeight` of 80.<br/>

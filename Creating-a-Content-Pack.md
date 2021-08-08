@@ -124,3 +124,5 @@ This is a simple `texture.json`, which adds a two texture variations for the Sun
 The corresponding `texture.png`
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Sunflower/texture.png)
+
+**Note:** You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`.

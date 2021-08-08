@@ -96,7 +96,7 @@ The file `texture.json` determines what object to give alternative textures and 
 An overview of the required properties for `texture.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
-`Name` | **Required** | Name of the item, which **must match exactly** to the item's name)<br/>**For crops and saplings:** Use the seed's name (e.g. Bean Starter, Poppy Seeds, Apple Sapling)<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Properties#names) | `N/A`
+`Name` | **Required** | Name of the item, which **must match exactly** to the item's name<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names) | `N/A`
 `Type` | **Required** | The type of the item (e.g. `Crop` for crops, `Craftable` for chests)<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types) | `N/A`
 `Seasons` | **Optional** | The specific seasons for the textures to appear (leaving blank will allow for all seasons)<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons) | `[]`
 `TextureWidth` <sup>[1](#dimensions)</sup> | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`

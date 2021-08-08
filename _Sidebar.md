@@ -2,15 +2,17 @@
 * [Creating a Content Pack][content_pack]
 * [Content Patcher Integration][content_patcher]
 
+# Texture Properties
+* [Texture Types][types]
+* [Texture Names][names]
+* [Seasons][seasons]
+* [Manual Variations][manual_variations]
+
 # SMAPI Commands
 * [Reloading Textures][smapi_reload]
 
 # Resources
 * [Examples][examples]
-* [Texture Types][types]
-* [Texture Names][properties]
-* [Seasons][seasons]
-* [Manual Variations][manual_variations]
 * [Frequently Asked Questions][faq]
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack

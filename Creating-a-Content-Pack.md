@@ -67,9 +67,9 @@ After creating the `Textures` folder you'll want to create a sub-folder **for ev
 └── Textures
     ├── Poppy
     │
-    ├── MiniObelisk
+    ├── MiniObelisk_Summer
     │
-    └── StoneChest
+    └── MiniObelisk_Winter
 ```
 
 &nbsp;
@@ -84,13 +84,13 @@ For example:
     │   ├── texture.json
     │   └── texture.png
     │
-    ├── MiniObelisk
+    ├── MiniObelisk_Summer
     │   ├── texture.json
     │   └── texture.png
     │
-    └── StoneChest
+    └── MiniObelisk_Winter
         ├── texture.json
-        └── texture.json
+        └── texture.png
 ```
 
 The file `texture.json` determines what object to give alternative textures and what variations to apply.

@@ -1,6 +1,7 @@
 # Overview
 * [Creating a Content Pack][content_pack]
 * [Content Patcher Integration][content_patcher]
+* [Paint Bucket Tool][paint_bucket]
 
 # Texture Properties
 * [Texture Names][names]
@@ -26,6 +27,7 @@
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
+[paint_bucket]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types

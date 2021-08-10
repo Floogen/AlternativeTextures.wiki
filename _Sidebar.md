@@ -1,7 +1,10 @@
 # Overview
 * [Creating a Content Pack][content_pack]
 * [Content Patcher Integration][content_patcher]
-* [Paint Bucket Tool][paint_bucket]
+* Resources
+  * [Examples][examples]
+  * [Paint Bucket Tool][paint_bucket]
+  * [Unsupported Objects][unsupported_objects]
 
 # Texture Properties
 * [Texture Names][names]
@@ -22,8 +25,8 @@
 * [Reloading Textures][smapi_reload]
 
 # Resources
-* [Examples][examples]
-* [Frequently Asked Questions][faq]
+
+
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
@@ -31,6 +34,7 @@
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types
+[unsupported_objects]: https://github.com/Floogen/AlternativeTextures/wiki/Unsupported-Objects
 
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
 [bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#bush-item-names

@@ -202,7 +202,7 @@ If you want to give each texture variation a different chance of occurring, then
 ## Using keywords
 The `Keywords` property is used by the [paint bucket tool](https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool) to allow users to more easily search for specific textures for the selected item.
 
-By default, the `Keywords` property is populated with the content pack's `UniqueId` property in `manifest.json`.
+By default, the `Keywords` property is populated with the content pack's `UniqueId` value in `manifest.json`.
 Example `Keywords` usage:
 ```jsonc
 {

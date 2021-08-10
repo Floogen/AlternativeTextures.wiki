@@ -5,7 +5,7 @@ These objects **_may eventually_** become supported.
 &nbsp;
 ### Currently Unsupported Objects
 * Purchasable Furniture <sup>[1](#furniture)</sup>
-* Animated Producer Framework Mod machines
+* Animated [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) Machines
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
 
 

@@ -31,7 +31,7 @@
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types
-[unsupported_objects]: https://github.com/Floogen/AlternativeTextures/wiki/Unsupported-Objects
+[unsupported_objects]: https://github.com/Floogen/AlternativeTextures/wiki/Framework-Limitations
 
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
 [bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#bush-item-names

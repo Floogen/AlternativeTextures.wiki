@@ -5,7 +5,7 @@
 * Resources
   * [Examples][examples]
   * [Paint Bucket Tool][paint_bucket]
-  * [Unsupported Objects][unsupported_objects]
+  * [Framework Limitations][unsupported_objects]
 
 # Texture Properties
 * [Texture Names][names]

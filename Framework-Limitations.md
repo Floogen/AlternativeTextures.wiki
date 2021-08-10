@@ -7,4 +7,4 @@ These objects **_may eventually_** become supported.
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
 
 
-1. <a name="furniture">Craftable furniture (like [Tub o' Flowers](https://stardewvalleywiki.com/Tub_o%27_Flowers)) **is supported.**</a>
+1. <a name="furniture">Craftable furniture (like [Tub o' Flowers](https://stardewvalleywiki.com/Tub_o%27_Flowers)) is supported.</a>

@@ -210,7 +210,8 @@ Example `Keywords` usage:
   "Type": "Crop",
   "TextureWidth": 96,
   "TextureHeight": 32,
-  "Keywords": [ "Test", "Other test", "Etc." ]
+  "Keywords": [ "Test", "Other test", "Etc." ],
+  "Variations": 2
 }
 ```
 

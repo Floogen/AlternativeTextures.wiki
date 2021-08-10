@@ -2,6 +2,8 @@ Different `ItemName` values are expected depending on the given `Type` value.
 
 This page breakdowns each `Type` with their expected `ItemName` values.
 
+These same rules apply for [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720) objects.
+
 ## Bush Item Names
 For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.
 

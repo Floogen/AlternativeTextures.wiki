@@ -1,6 +1,7 @@
 # Overview
 * [Creating a Content Pack][content_pack]
 * [Content Patcher Integration][content_patcher]
+
 * Resources
   * [Examples][examples]
   * [Paint Bucket Tool][paint_bucket]

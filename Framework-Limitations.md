@@ -2,7 +2,7 @@ Some objects aren't currently supported by the framework due to needing special 
 
 These objects **_may eventually_** become supported.
 
-## Currently Unsupported
+## Currently Unsupported Objects
 * Purchasable Furniture <sup>[1](#furniture)</sup>
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
 

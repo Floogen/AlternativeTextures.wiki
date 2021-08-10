@@ -25,10 +25,6 @@
 # SMAPI Commands
 * [Reloading Textures][smapi_reload]
 
-# Resources
-
-
-
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
 [paint_bucket]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool

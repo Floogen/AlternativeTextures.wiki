@@ -2,13 +2,15 @@ The Paint Bucket tool allows for users to change the selected texture for most p
 
 ### Where to purchase
 The Paint Bucket can be purchased from Robin's store.
+![](https://imgur.com/PK5nVtf.png)
 
 
 ### How to use
-Simply left click on a supported item (which has textures available for the current season)
+Simply left click on a supported item (if it has textures available for the current season).
+![](https://imgur.com/A4VDgxi.png)
 
 
-### Objects not supported for Paint Bucket
+### Objects not supported by the Paint Bucket
 * Crops
 * Giant Crops
 * Trees

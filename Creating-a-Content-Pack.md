@@ -2,9 +2,9 @@ A content pack for Alternative Textures (AT) allows for texture variation for mo
 
 These content packs are compatible with other AT content packs, meaning multiple packs can modify the same object (e.g. multiple AT content packs can offer alternative textures for the [Mini-Obelisk](https://stardewvalleywiki.com/Mini-Obelisk) object).
 
-This framework also supports objects from [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720).
-
 The concept for adding a new texture variation is very similar to replacing a texture via Content Patcher's [Load](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md#load) action.
+
+This framework also supports objects from [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720).
 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.

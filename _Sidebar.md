@@ -7,6 +7,9 @@
   * [Paint Bucket Tool][paint_bucket]
   * [Framework Limitations][unsupported_objects]
 
+# SMAPI Commands
+* [Reloading Textures][smapi_reload]
+
 # Texture Properties
 * [Texture Names][names]
   * [Bush][bush_names]
@@ -21,9 +24,6 @@
 * [Seasons][seasons]
 * [Manual Variations][manual_variations]
 * [Keywords][keywords]
-
-# SMAPI Commands
-* [Reloading Textures][smapi_reload]
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration

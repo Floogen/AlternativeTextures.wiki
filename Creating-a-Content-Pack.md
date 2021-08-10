@@ -102,6 +102,7 @@ Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the item, which **must match exactly** to the item's name<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names) | `N/A`
 `Type` | **Required** | The type of the item (e.g. `Crop` for crops, `Craftable` for chests)<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types) | `N/A`
+`Keywords` | **Optional** | Used by [paint bucket's](https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool) search function to allow for easier searching of specific textures| `[ "UNIQUE_ID" ]`
 `Seasons` | **Optional** | The specific seasons for the textures to appear (leaving blank will allow for all seasons)<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons) | `[]`
 `TextureWidth` <sup>[1](#dimensions)</sup> | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`
 `TextureHeight` <sup>[1](#dimensions)</sup> | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
@@ -197,6 +198,21 @@ If you want to give each texture variation a different chance of occurring, then
 ```
 
 **Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.
+
+## Using keywords
+The `Keywords` property is used by the [paint bucket tool](https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool) to allow users to more easily search for specific textures for the selected item.
+
+By default, the `Keywords` property is populated with the content pack's `UniqueId` property in `manifest.json`.
+Example `Keywords` usage:
+```jsonc
+{
+  "ItemName": "Sunflower Seeds",
+  "Type": "Crop",
+  "TextureWidth": 96,
+  "TextureHeight": 32,
+  "Keywords": [ "Test", "Other test", "Etc." ]
+}
+```
 
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/AlternativeTextures/wiki/Examples).

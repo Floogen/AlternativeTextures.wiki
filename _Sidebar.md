@@ -15,6 +15,7 @@
 * [Texture Types][types]
 * [Seasons][seasons]
 * [Manual Variations][manual_variations]
+* [Keywords][keywords]
 
 # SMAPI Commands
 * [Reloading Textures][smapi_reload]
@@ -41,4 +42,5 @@
 
 [seasons]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons
 [manual_variations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations
+[keywords]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-keywords
 [faq]: https://github.com/Floogen/AlternativeTextures/wiki/FAQ

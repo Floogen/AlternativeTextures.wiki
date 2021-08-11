@@ -7,6 +7,7 @@ These objects **_may eventually_** become supported.
 * Purchasable Furniture <sup>[1](#furniture)</sup>
 * Animated [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) Machines
 * [Content Patcher Animations](https://www.nexusmods.com/stardewvalley/mods/3853)
+* [Crafted Paths](https://stardewvalleywiki.com/Crafting#Decor)
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
 
 

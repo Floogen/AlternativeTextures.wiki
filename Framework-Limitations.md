@@ -6,6 +6,7 @@ These objects **_may eventually_** become supported.
 ### Currently Unsupported Objects
 * Purchasable Furniture <sup>[1](#furniture)</sup>
 * Animated [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) Machines
+* [Bigger Craftables](https://www.nexusmods.com/stardewvalley/mods/7530)
 * [Content Patcher Animations](https://www.nexusmods.com/stardewvalley/mods/3853)
 * [Crafted Paths](https://stardewvalleywiki.com/Crafting#Decor)
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)

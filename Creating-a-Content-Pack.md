@@ -115,7 +115,7 @@ Property |  | Description | Default
     b. Mini-Obelisks would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
     c. Apple Sapling would have a `TextureWidth` of 432 and a `TextureHeight` of 80.<br/>
 
-### Basic example
+### Basic json example
 This is a simple `texture.json`, which adds a two texture variations for the Sunflower object.
 
 ```jsonc
@@ -128,15 +128,18 @@ This is a simple `texture.json`, which adds a two texture variations for the Sun
 }
 ```
 
+You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`. 
+
+In this example, each texture variation has a ~33% chance of occurring (one third for each of the two variations and one third for the default game texture).
+
+### Basic texture example
 The corresponding `texture.png`
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Sunflower/texture.png)
 
-**Note:** The `texture.png` should (in most cases) be a "copy" of the original sprite in terms of `TextureWidth`. See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures) for references on how to create your textures.
+The `texture.png` should (in most cases) be a "copy" of the original sprite in terms of `TextureWidth`.
 
-You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`. 
-
-In this example, each texture variation has a ~33% chance of occurring (one third for each of the two variations and one third for the default game texture).
+See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures) for references on how to create your textures.
 
 ## Using seasons
 The optional `Seasons` property accepts an array of season names. If specified, the framework will limit the texture's appearance to only occur during those specified seasons. This is useful if you want to display different textures for different seasons, such as with fences.

@@ -132,6 +132,8 @@ The corresponding `texture.png`
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Sunflower/texture.png)
 
+**Note:** The `texture.png` should (in most cases) be a "copy" of the original sprite in terms of `TextureWidth`. See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures) for reference of how to create your textures.
+
 You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`. 
 
 In this example, each texture variation has a ~33% chance of occurring (one third for each of the two variations and one third for the default game texture).

@@ -8,7 +8,7 @@ These objects **_may eventually_** become supported.
 * Animated [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) Machines
 * [Bigger Craftables](https://www.nexusmods.com/stardewvalley/mods/7530)
 * [Content Patcher Animations](https://www.nexusmods.com/stardewvalley/mods/3853)
-* [Crafted Paths](https://stardewvalleywiki.com/Crafting#Decor)
+* ~~[Crafted Paths](https://stardewvalleywiki.com/Crafting#Decor)~~ - Supported in v1.1.0+
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
 
 

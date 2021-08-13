@@ -114,6 +114,7 @@ Property |  | Description | Default
     a. Sunflowers would have a `TextureWidth` of 96 and a `TextureHeight` of 32.<br/>
     b. Mini-Obelisks would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
     c. Apple Sapling would have a `TextureWidth` of 432 and a `TextureHeight` of 80.<br/>
+    d. Loom would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
 
 ### Basic json example
 This is a simple `texture.json`, which adds a two texture variations for the Sunflower object.

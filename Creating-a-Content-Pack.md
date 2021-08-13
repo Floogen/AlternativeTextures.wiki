@@ -175,7 +175,7 @@ You can see `Variations` was given the value of 2. This value reflects the amoun
 ### Animated texture example
 The corresponding `texture.png`
 
-![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Loom/texture.png)
+![](https://github.com/Floogen/AlternativeTextures/blob/v1.1.1/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Texture%20Exceptions/Loom/texture.png)
 
 The `texture.png` should (in most cases) be a "copy" of the original sprite in terms of `TextureWidth`.
 

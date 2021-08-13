@@ -3,8 +3,9 @@ Some objects aren't currently supported by the framework due to needing special 
 These objects **_may eventually_** become supported.
 
 &nbsp;
-### Currently Unsupported Objects
+### Currently Unsupported
 * Purchasable Furniture <sup>[1](#furniture)</sup>
+* [Recoloring](https://stardewvalleywiki.com/Chest#Coloring) of Chests & Stone Chests
 * Animated [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) Machines
 * [Bigger Craftables](https://www.nexusmods.com/stardewvalley/mods/7530)
 * [Content Patcher Animations](https://www.nexusmods.com/stardewvalley/mods/3853)

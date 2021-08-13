@@ -1,5 +1,6 @@
 # Overview
 * [Creating a Content Pack][content_pack]
+  * [Texture Exceptions][exceptions]
 * [Content Patcher Integration][content_patcher]
 <br/><br/>
 * Resources
@@ -26,6 +27,7 @@
 * [Keywords][keywords]
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
+[exceptions]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
 [paint_bucket]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading

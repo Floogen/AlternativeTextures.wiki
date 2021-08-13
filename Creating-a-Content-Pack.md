@@ -56,7 +56,7 @@ It is important to note that the `manifest.json` file must contain the following
 }
 ```
 
-**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Alternative Textures [found here](https://github.com/Floogen/AlternativeTextures/blob/2552e036243ffad47bde487e7b37b26c50a98086/AlternativeTextures/Properties/AssemblyInfo.cs#L35).
+**Note:** Replace `"MinimumVersion": "USE.LATEST.VERSION"` with the latest version number of Alternative Textures [found here](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Properties/AssemblyInfo.cs#L35).
 
 &nbsp;
 # Creating Textures
@@ -73,6 +73,18 @@ After creating the `Textures` folder you'll want to create a sub-folder **for ev
     ├── MiniObelisk_Summer
     │
     └── MiniObelisk_Winter
+```
+
+You can also have sub-folders under the `Textures` folder for organizing, like so:
+```
+.
+└── Textures
+    ├── Summer
+    │   ├── MiniObelisk
+    │   └── Poppy
+    │
+    └── Winter
+        └── MiniObelisk
 ```
 
 &nbsp;
@@ -116,6 +128,8 @@ Property |  | Description | Default
     c. Apple Sapling would have a `TextureWidth` of 432 and a `TextureHeight` of 80.<br/>
     d. Loom would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
 
+**Note:** The framework expects all available frames for items with animations, such as the Loom. See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Loom) for reference.
+
 ### Basic json example
 This is a simple `texture.json`, which adds a two texture variations for the Sunflower object.
 
@@ -142,6 +156,31 @@ The `texture.png` should (in most cases) be a "copy" of the original sprite in t
 
 See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures) for references on how to create your textures.
 
+
+### Animated json example
+This is an example `texture.json`, which shows variations for the animated machine Loom object.
+
+```jsonc
+{
+  "ItemName": "Loom",
+  "Type": "Craftable",
+  "TextureWidth": 16,
+  "TextureHeight": 32,
+  "Variations": 2
+}
+```
+
+You can see `Variations` was given the value of 2. This value reflects the amount of rows within `texture.png`, which is divided by the given value in `TextureHeight`.
+
+### Animated texture example
+The corresponding `texture.png`
+
+![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Loom/texture.png)
+
+The `texture.png` should (in most cases) be a "copy" of the original sprite in terms of `TextureWidth`.
+
+**Note:** The Loom is one of the [exceptions](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions) for how `texture.png` is to be used.
+
 ## Using seasons
 The optional `Seasons` property accepts an array of season names. If specified, the framework will limit the texture's appearance to only occur during those specified seasons. This is useful if you want to display different textures for different seasons, such as with fences.
 
@@ -163,7 +202,7 @@ In the above example, the framework would only use that texture if the sapling w
 
 Once the season becomes fall, the framework will temporarily revert it back to the vanilla texture until the summer season reoccurs.
 
-However, you included _another_ apple sapling texture variation within the same content pack like so:
+However, if you included _another_ apple sapling texture variation within the same content pack like so:
 ```jsonc
 {
   "ItemName": "Apple Sapling",
@@ -219,6 +258,37 @@ Example `Keywords` usage:
   "TextureHeight": 32,
   "Keywords": [ "Test", "Other test", "Etc." ],
   "Variations": 2
+}
+```
+
+Manual variations are also capable of utilizing the `Keywords` property with some slight differences:
+* The top-level parent `Keywords` shares its values with all `ManualVariations`.
+* `Keywords` listed in `ManualVariations` aren't shared with the top-level parent `Keywords`.
+* `Keywords` listed in `ManualVariations` aren't shared with other variations.
+
+Example `ManualVariations` `Keywords` usage:
+```jsonc
+{
+  "ItemName": "Sunflower Seeds",
+  "Type": "Crop",
+  "TextureWidth": 96,
+  "TextureHeight": 32,
+  "Keywords": [ "This is shared with all ManualVariations" ],
+  "ManualVariations": [
+    {
+      "Id": -1, // Note: -1 is the default vanilla texture. It is not required, but it allows better control of when the vanilla texture appears
+      "ChanceWeight": 0.9
+    },
+    {
+      "Id": 0,
+      "ChanceWeight": 0.1,
+      "Keywords": [ "This is not shared with top-level", "This is not shared with other variations" ]
+    },
+    {
+      "Id": 1,
+      "ChanceWeight": 0.5
+    }
+  ]
 }
 ```
 

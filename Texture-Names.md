@@ -16,6 +16,7 @@ For textures that have a `Type` of `Craftable`: `ItemName` should match exactly 
 
 Some `ItemName` examples:
 * Wood Fence
+* Gate
 * Mini-Obelisk
 * Cask
 * Chest

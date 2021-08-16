@@ -129,6 +129,7 @@ Property |  | Description | Default
     d. Loom would have a `TextureWidth` of 16 and a `TextureHeight` of 32.<br/>
     e. Gate would have a `TextureWidth` of 48 and a `TextureHeight` of 224.<br/>
     f. Wood Fence would have a `TextureWidth` of 48 and a `TextureHeight` of 128.<br/>
+    g. Brown Couch would have a `TextureWidth` of 128 and a `TextureHeight` of 96.<br/>
 
 **Note:** The framework expects all available frames for items with animations, such as the Loom. See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Loom) for reference.
 

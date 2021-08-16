@@ -21,4 +21,4 @@ Some furniture use an additional "front" texture to draw over the player while s
 
 See the Brown Couch from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Furniture/BrownCouch):
 
-![](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Furniture/BrownCouch/texture.png)
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Furniture/BrownCouch/texture.png)

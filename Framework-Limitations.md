@@ -4,13 +4,10 @@ These objects **_may eventually_** become supported.
 
 &nbsp;
 ### Currently Unsupported
-* Purchasable Furniture <sup>[1](#furniture)</sup>
+* ~~Purchasable Furniture~~ - Supported in v2.1.0+
 * [Recoloring](https://stardewvalleywiki.com/Chest#Coloring) of Chests & Stone Chests
 * Animated [Producer Framework Mod](https://www.nexusmods.com/stardewvalley/mods/4970) Machines
 * [Bigger Craftables](https://www.nexusmods.com/stardewvalley/mods/7530)
 * [Content Patcher Animations](https://www.nexusmods.com/stardewvalley/mods/3853)
 * ~~[Crafted Paths](https://stardewvalleywiki.com/Crafting#Decor)~~ - Supported in v1.1.0+
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
-
-
-1. <a name="furniture">Craftable furniture (like [Tub o' Flowers](https://stardewvalleywiki.com/Tub_o%27_Flowers)) is supported.</a>

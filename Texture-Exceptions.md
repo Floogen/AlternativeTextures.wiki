@@ -15,3 +15,10 @@ The auto-petter's spinning hand must be included in each row of the variation, a
 See the Auto-Petter from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Texture%20Exceptions/AutoPetter):
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/v1.1.1/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Texture%20Exceptions/AutoPetter/texture.png)
+
+### Furniture
+Some furniture use an additional "front" texture to draw over the player while sitting. These "front" textures should be placed directly under the sprite that use them.
+
+See the Brown Couch from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Furniture/BrownCouch):
+
+![](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Furniture/BrownCouch/texture.png)

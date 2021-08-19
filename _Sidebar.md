@@ -2,10 +2,12 @@
 * [Creating a Content Pack][content_pack]
   * [Texture Exceptions][exceptions]
 * [Content Patcher Integration][content_patcher]
+  * [Modifying Tool Sprites][tool_sprites]
 <br/><br/>
 * Resources
   * [Examples][examples]
   * [Paint Bucket Tool][paint_bucket]
+  * [Paint Brush Tool][paint_brush]
   * [Framework Limitations][unsupported_objects]
 
 # SMAPI Commands
@@ -29,7 +31,9 @@
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [exceptions]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
+[tool_sprites]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration#modifying-alternative-texture-tool-sprites
 [paint_bucket]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool
+[paint_brush]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Brush-Tool
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types

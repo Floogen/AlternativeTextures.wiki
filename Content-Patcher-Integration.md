@@ -82,8 +82,47 @@ The token's structure is as follows:
 
 **Note:** The input value `ALTERNATIVE_TEXTURES_MANIFEST_UNIQUE_ID.ItemName_Season` should be the manifest unique ID of the Alternative Textures content pack, _not_ the Content Patcher manifest.
 
+## Modifying Alternative Texture's Tool Sprites
+The frameworks tools are also available to be edited, should you want to utilize a Content Patcher pack to modify them.
+
+The token's structure for AT's tools is slightly different:
+`{{PeacefulEnd.AlternativeTextures/Tools:TOOL_NAME}}`
+
+`TOOL_NAME` must be one of the following values:
+* PaintBucket
+* PaintBrush_Empty
+* PaintBrush_Filled
+
+Example of a `content.json` which replaces the Paint Bucket sprite with a texture from `alt_paint_bucket.png`:
+```jsonc
+{
+  "Format": "1.22.0",
+  "Changes": [
+    {
+      "LogName": "Test AT Tool Modification",
+      "Action": "EditImage",
+      "Target": "{{PeacefulEnd.AlternativeTextures/Tools:PaintBucket}}",
+      "FromFile": "assets/alt_paint_bucket.png",
+      "FromArea": {
+        "X": "0",
+        "Y": "0",
+        "Width": "16",
+        "Height": "16"
+      },
+      "ToArea": {
+        "X": "0",
+        "Y": "0",
+        "Width": "16",
+        "Height": "16"
+      },
+      "Update": "OnDayStart"
+    }
+  ]
+}
+```
+
 ## Caveats
-When using Content Patcher to make changes to a `texture.png`, there are a few things to keep in mind.
+When using Content Patcher to make changes with Alternative Textures, there are a few things to keep in mind.
 
 #### Update rates
 The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field.

@@ -11,8 +11,6 @@ Right click on a supported item to copy the current texture.
 Left click to paste the copied texture onto the target object.
 
 Right clicking on an empty tile will clear the paint brush.
-![](https://imgur.com/BI7dIj0.gifv)
-
 
 ### Objects not supported by the Paint Brush
 * Crops

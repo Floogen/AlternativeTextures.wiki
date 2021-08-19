@@ -31,7 +31,7 @@
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [exceptions]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions
 [content_patcher]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration
-[tool_sprites]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration#modifying-alternative-texture-tool-sprites
+[tool_sprites]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration#modifying-alternative-textures-tool-sprites
 [paint_bucket]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool
 [paint_brush]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Brush-Tool
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading

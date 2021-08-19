@@ -2,7 +2,7 @@ The Paint Brush tool allows for users to copy the selected texture for most plac
 
 ### Where to purchase
 The Paint Brush can be purchased from Robin's store.
-![](https://imgur.com/PK5nVtf.png)
+![](https://imgur.com/QnjHHYy.png)
 
 
 ### How to use
@@ -11,7 +11,7 @@ Right click on a supported item to copy the current texture.
 Left click to paste the copied texture onto the target object.
 
 Right clicking on an empty tile will clear the paint brush.
-![](https://imgur.com/A4VDgxi.png)
+![](https://imgur.com/BI7dIj0.gif)
 
 
 ### Objects not supported by the Paint Brush

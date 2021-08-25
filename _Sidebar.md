@@ -16,6 +16,7 @@
 # Texture Properties
 * [Texture Names][names]
   * [Bush][bush_names]
+  * [Character][character_names]
   * [Craftable][craftable_names]
   * [Crop][crop_names]
   * [FruitTree][fruit_tree_names]
@@ -41,6 +42,7 @@
 
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
 [bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#bush-item-names
+[character_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#character-names
 [craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names
 [crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#crop-item-names
 [fruit_tree_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names

@@ -10,7 +10,8 @@ For textures that have a `Type` of `Bush`: `ItemName` should match exactly to on
 Valid `ItemName` for `Bush` types:
 * Tea
 
-&nbsp;## Character Names
+&nbsp;
+## Character Names
 For textures that have a `Type` of `Character`: `ItemName` should match exactly to the character's name _in most cases_.
 
 The only `Character` currently supported is `Baby` and `Toddler`.

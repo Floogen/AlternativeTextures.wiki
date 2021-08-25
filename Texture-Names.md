@@ -10,6 +10,16 @@ For textures that have a `Type` of `Bush`: `ItemName` should match exactly to on
 Valid `ItemName` for `Bush` types:
 * Tea
 
+&nbsp;## Character Names
+For textures that have a `Type` of `Character`: `ItemName` should match exactly to the character's name _in most cases_.
+
+The only `Character` currently supported is `Baby` and `Toddler`.
+Some `ItemName` examples:
+* Baby_Light
+* Baby_Dark
+* Toddler_Male_Light
+* Toddler_Female_Dark
+
 &nbsp;
 ## Craftable Item Names
 For textures that have a `Type` of `Craftable`: `ItemName` should match exactly to the **item's name**, which are listed here under [Data](https://stardewvalleywiki.com/Modding:Big_craftables_data#Raw_data).

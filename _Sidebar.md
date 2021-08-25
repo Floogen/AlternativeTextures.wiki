@@ -8,6 +8,7 @@
   * [Examples][examples]
   * [Paint Bucket Tool][paint_bucket]
   * [Paint Brush Tool][paint_brush]
+  * [Scissors Tool][scissors]
   * [Framework Limitations][unsupported_objects]
 
 # SMAPI Commands
@@ -35,6 +36,7 @@
 [tool_sprites]: https://github.com/Floogen/AlternativeTextures/wiki/Content-Patcher-Integration#modifying-alternative-textures-tool-sprites
 [paint_bucket]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool
 [paint_brush]: https://github.com/Floogen/AlternativeTextures/wiki/Paint-Brush-Tool
+[scissors]: https://github.com/Floogen/AlternativeTextures/wiki/Scissors-Tool
 [smapi_reload]: https://github.com/Floogen/AlternativeTextures/wiki/SMAPI-Commands#reloading
 [examples]: https://github.com/Floogen/AlternativeTextures/wiki/Examples
 [types]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types

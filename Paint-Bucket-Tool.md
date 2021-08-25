@@ -13,6 +13,4 @@ Simply left click on a supported item (if it has textures available for the curr
 ### Objects not supported by the Paint Bucket
 * Crops
 * Giant Crops
-* Trees
-* Fruit Trees
 * Grass

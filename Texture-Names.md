@@ -12,10 +12,17 @@ Valid `ItemName` for `Bush` types:
 
 &nbsp;
 ## Character Names
-For textures that have a `Type` of `Character`: `ItemName` should match exactly to the character's name _in most cases_.
+For textures that have a `Type` of `Character`: `ItemName` should match exactly to the character's file name _in most cases_.
 
-The only `Character` currently supported is `Baby` and `Toddler`.
 Some `ItemName` examples:
+* BabyBrown Cow
+* Brown Cow
+* BabySheep
+* Sheep
+* ShearedSheep
+
+### Exceptions
+For `Character` type of `Baby` and `Toddler`, the following pattern should be used for `ItemName`:
 * Baby_Light
 * Baby_Dark
 * Toddler_Male_Light

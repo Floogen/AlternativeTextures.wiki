@@ -4,6 +4,27 @@ Alternative Textures integrates with Content Patcher by creating [dynamic tokens
 
 **Note:** Using Content Patcher along with Alternative Textures requires a fair bit of understanding of both mods and this part of the Wiki assumes you are familiar with them. If you are not, please read over the [Creating a Content Pack](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack) and Content Patcher's [Author Guide](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md) before proceeding.
 
+## Important - Enabling Texture For Tracking
+To enable your `texture.png` to be editable by Content Patcher, you must ensure that the `texture.json` has the `EnableContentPatcherCheck` set to `true`.
+
+See the below example:
+```jsonc
+{
+  "ItemName": "Mini-Obelisk",
+  "Type": "Craftable",
+  "Seasons": [ "Summer", "Fall" ],
+  "EnableContentPatcherCheck": true,
+  "Keywords": [ "Test" ],
+  "TextureWidth": 16,
+  "TextureHeight": 32,
+  "Variations": 28
+}
+```
+
+Failing to set `EnableContentPatcherCheck` to `true` will result in Content Patcher's changes not being detected by Alternative Textures.
+
+**Note:** Only enable `EnableContentPatcherCheck` for textures you are using Content Patcher on. Enabling on all `texture.json` **is not recommended**, as it has adverse effects on the loading time while changing locations in-game.
+
 ## Using Content Patcher
 To utilize Content Patcher, you'll need to first make a content pack for Content Patcher with a required dependency on Alternative Textures.
 
@@ -72,7 +93,7 @@ Example of a `content.json` which replaces the first variation in `textures.png`
 }
 ```
 
-### The Alternative Textures token
+### The Alternative Textures Token
 Notice the `"Target"` property is set to: `{{PeacefulEnd.AlternativeTextures/Textures:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk_Summer}}`
 
 This is the dynamic token created by the framework to enable Content Patcher to target a `texture.png`. In this particular example, the Alternative Textures token is targeting the `ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk` summer texture (from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/MiniObelisk)).

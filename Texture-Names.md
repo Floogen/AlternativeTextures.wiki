@@ -21,6 +21,12 @@ Some `ItemName` examples:
 * Sheep
 * ShearedSheep
 
+### Supported Characters
+The follow types of `Character` are supported:
+* Baby
+* Toddler
+* Farm Animals (e.g. sheep, cows, chickens and etc.)
+
 ### Exceptions
 For `Character` type of `Baby` and `Toddler`, the following pattern should be used for `ItemName`:
 * Baby_Light

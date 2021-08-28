@@ -6,5 +6,5 @@ The Paint Bucket can be purchased from Robin's store.
 
 
 ### How to use
-Simply left click on a supported item (if it has textures available for the current season).
+Simply left click on a supported entity (if it has textures available for the current season).
 ![](https://imgur.com/EhbA4j6.png)

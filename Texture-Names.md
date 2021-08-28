@@ -73,6 +73,9 @@ Some `ItemName` examples:
 * Cauliflower
 * Pumpkin
 
+### More Giant Crops
+Alternative Textures supports [More Giant Crops](https://www.nexusmods.com/stardewvalley/mods/5263). Simply use the product name, such as Sunflower, for the `ItemName`.
+
 &nbsp;
 ## Grass Item Names
 For textures that have a `Type` of `Grass`: `ItemName` should match exactly to one of the below values.

@@ -16,6 +16,7 @@
 
 # Texture Properties
 * [Texture Names][names]
+  * [Building][building_names]
   * [Bush][bush_names]
   * [Character][character_names]
   * [Craftable][craftable_names]
@@ -43,6 +44,7 @@
 [unsupported_objects]: https://github.com/Floogen/AlternativeTextures/wiki/Framework-Limitations
 
 [names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names
+[building_names]:https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#building-names
 [bush_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#bush-item-names
 [character_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#character-names
 [craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names

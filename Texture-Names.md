@@ -30,6 +30,7 @@ Some `ItemName` examples:
 * BabySheep
 * Sheep
 * ShearedSheep
+* Horse
 
 ### Supported Characters
 The follow types of `Character` are supported:

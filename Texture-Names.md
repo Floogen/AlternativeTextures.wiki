@@ -4,6 +4,16 @@ This page breakdowns each `Type` with their expected `ItemName` values.
 
 These same rules apply for [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720) objects.
 
+## Building Names
+For textures that have a `Type` of `Building`: `ItemName` should match exactly to the building's file name _in most cases_.
+
+Some `ItemName` examples:
+* Mill
+* Junimo Hut
+* Desert Obelisk
+* Deluxe Barn
+
+&nbsp;
 ## Bush Item Names
 For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.
 

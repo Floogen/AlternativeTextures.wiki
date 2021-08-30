@@ -1,4 +1,4 @@
-A content pack for Alternative Textures (AT) allows for texture variation for most placeable objects (including from [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)).
+A content pack for Alternative Textures (AT) allows for texture variation for most placeable objects (including from [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720)), furniture, entities (farm animals and horses) and buildings (such as barns).
 
 These content packs are compatible with other AT content packs, meaning multiple packs can modify the same object (e.g. multiple AT content packs can offer alternative textures for the [Mini-Obelisk](https://stardewvalleywiki.com/Mini-Obelisk) object).
 

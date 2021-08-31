@@ -31,19 +31,27 @@ Some `ItemName` examples:
 * Sheep
 * ShearedSheep
 * Horse
+* Dog
+* Cat
 
 ### Supported Characters
 The follow types of `Character` are supported:
 * Baby
 * Toddler
 * Farm Animals (e.g. sheep, cows, chickens and etc.)
+* Horse
+* Pets (e.g. dog and cat)
 
 ### Exceptions
-For `Character` type of `Baby` and `Toddler`, the following pattern should be used for `ItemName`:
+For `Character` with `ItemName` of `Baby` and `Toddler`, the following pattern should be used for `ItemName`:
 * Baby_Light
 * Baby_Dark
 * Toddler_Male_Light
 * Toddler_Female_Dark
+
+For `Character` with `ItemName` of `Dog` and `Cat`, the following pattern should be used for `ItemName`:
+* Cat
+* Dog
 
 &nbsp;
 ## Craftable Item Names
@@ -56,6 +64,9 @@ Some `ItemName` examples:
 * Cask
 * Chest
 * Stone Chest
+
+### A Note on Dimensions
+Most BigCraftables have a `TextureWidth`x`TextureHeight` dimension of 16x32.
 
 &nbsp;
 ## Crop Item Names

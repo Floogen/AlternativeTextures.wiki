@@ -17,6 +17,10 @@ The concept for adding a new texture variation is very similar to replacing a te
 
     a. This image file should be a modified version of the object's existing sprite.
 
+    b. You can use individual split textures (e.g. `texture_1.png`, `texture_2.png`...) rather than a single `texture.png`.
+
+    c. If both split textures files and `texture.png` exist under the same folder, `texture.png` will be used instead.
+
 ***
 # Structure
 An Alternative Textures content pack consists of the following structure:
@@ -28,6 +32,11 @@ An Alternative Textures content pack consists of the following structure:
     ├── Cask_Summer
     │   ├── texture.json
     │   └── texture.png
+    │
+    ├── Suit_Of_Armor
+    │   ├── texture.json
+    │   ├── texture_1.png
+    │   └── texture_2.png
     │
     └── Sunflower
         ├── texture.json
@@ -70,6 +79,8 @@ After creating the `Textures` folder you'll want to create a sub-folder **for ev
 └── Textures
     ├── Poppy
     │
+    ├── Suit_Of_Armor
+    │
     ├── MiniObelisk_Summer
     │
     └── MiniObelisk_Winter
@@ -99,6 +110,11 @@ For example:
     │   ├── texture.json
     │   └── texture.png
     │
+    ├── Suit_Of_Armor
+    │   ├── texture.json
+    │   ├── texture_1.png
+    │   └── texture_2.png
+    │
     ├── MiniObelisk_Summer
     │   ├── texture.json
     │   └── texture.png
@@ -111,6 +127,7 @@ For example:
 The file `texture.json` determines what object to give alternative textures and what variations to apply.
 
 An overview of the required properties for `texture.json`:
+
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `Name` | **Required** | Name of the item, which **must match exactly** to the item's name<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names) | `N/A`
@@ -154,12 +171,32 @@ In this example, each texture variation has a ~33% chance of occurring (one thir
 ### Basic texture example
 The corresponding `texture.png`
 
-![](https://github.com/Floogen/AlternativeTextures/blob/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Sunflower/texture.png)
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Crops/Sunflower/texture.png)
 
 The `texture.png` should (in most cases) be a "copy" of the original sprite in terms of `TextureWidth`.
 
 See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures) for references on how to create your textures.
 
+
+### Split texture example
+The framework normally expects a single `texture.png` that contains all the variations of the particular object for its respective `texture.json`. 
+
+If you prefer to have a separate image file for each texture variation, this is allowed so long as the following conditions are followed:
+* Each individual texture file must use the naming scheme of `texture_#.png`, where `#` is a number starting from 1.
+* The first split texture variation of an object should always be the name of `texture_1.png`.
+* If you mix both `texture.png` and split textures (i.e. `texture_1.png`), the former will be used instead.
+
+See [this example](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Split%20Texture%20Examples/SuitOfArmor) of an object with split texture variation files.
+
+The corresponding split texture image files:
+
+`texture_1.png`
+
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Split%20Texture%20Examples/SuitOfArmor/texture_1.png)
+
+`texture_2.png`
+
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Split%20Texture%20Examples/SuitOfArmor/texture_2.png)
 
 ### Animated json example
 This is an example `texture.json`, which shows variations for the animated machine Loom object.

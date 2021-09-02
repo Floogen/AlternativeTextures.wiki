@@ -181,7 +181,7 @@ See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/devel
 ### Split texture example
 The framework normally expects a single `texture.png` that contains all the variations of the particular object for its respective `texture.json`. 
 
-If you prefer to have a separate image file for each texture variation, this is allowed so long as the following conditions are followed:
+Individual texture files can be used instead of a single file, if the following rules are observed:
 * Each individual texture file must use the naming scheme of `texture_#.png`, where `#` is a number starting from 1.
 * The first split texture variation of an object should always be the name of `texture_1.png`.
 * If you mix both `texture.png` and split textures (i.e. `texture_1.png`), the former will be used instead.

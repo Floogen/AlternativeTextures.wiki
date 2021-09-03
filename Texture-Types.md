@@ -10,6 +10,7 @@ Property | Description
 `Craftable` | [Placeable Craftables](https://stardewvalleywiki.com/Crafting), such as [Fences](https://stardewvalleywiki.com/Crafting#Fences).
 `Grass` | [Grass](https://stardewvalleywiki.com/Grass).
 `Tree` | [Trees](https://stardewvalleywiki.com/Trees).
+`Flooring` | [Flooring](https://stardewvalleywiki.com/Flooring).
 `FruitTree` | [Fruit Trees](https://stardewvalleywiki.com/Fruit_Trees).
 `Furniture` | [Furniture](https://stardewvalleywiki.com/Furniture).
 `Crop` | [Crops](https://stardewvalleywiki.com/Crops).

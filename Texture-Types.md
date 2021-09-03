@@ -3,6 +3,7 @@ The `Type` is a required property that defines how an alternative texture is to 
 It is used in conjunction with the `ItemName` property in order assign the texture variation to the correct objects. 
 
 These are the current supported `Types` values:
+
 Property | Description
 ------------ | -------------
 `Craftable` | [Placeable Craftables](https://stardewvalleywiki.com/Crafting), such as [Fences](https://stardewvalleywiki.com/Crafting#Fences).

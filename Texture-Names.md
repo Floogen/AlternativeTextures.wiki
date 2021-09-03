@@ -82,9 +82,9 @@ Some `ItemName` examples:
 For textures that have a `Type` of `Flooring `: `ItemName` should match exactly to the **item's name**, which are listed here under [Flooring](https://stardewvalleywiki.com/Crafting#Decor).
 
 Some `ItemName` examples:
-* Apple Sapling
-* Pomegranate Sapling
-* Orange Sapling
+* Wood Floor
+* Gravel Path
+* Brick Floor
 
 &nbsp;
 ## Fruit Tree Item Names

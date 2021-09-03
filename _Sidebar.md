@@ -21,6 +21,7 @@
   * [Character][character_names]
   * [Craftable][craftable_names]
   * [Crop][crop_names]
+  * [Flooring][flooring_names]
   * [FruitTree][fruit_tree_names]
   * [Furniture][furniture_names]
   * [GiantCrop][giant_crop_names]
@@ -50,6 +51,7 @@
 [character_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#character-names
 [craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names
 [crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#crop-item-names
+[flooring_names]:https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#flooring-item-names
 [fruit_tree_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names
 [furniture_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names
 [giant_crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#giant-crop-item-names

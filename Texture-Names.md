@@ -78,6 +78,15 @@ Some `ItemName` examples:
 * Bean Starter
 
 &nbsp;
+## Flooring Item Names
+For textures that have a `Type` of `Flooring `: `ItemName` should match exactly to the **item's name**, which are listed here under [Flooring](https://stardewvalleywiki.com/Crafting#Decor).
+
+Some `ItemName` examples:
+* Apple Sapling
+* Pomegranate Sapling
+* Orange Sapling
+
+&nbsp;
 ## Fruit Tree Item Names
 For textures that have a `Type` of `FruitTree`: `ItemName` should match exactly to the **sapling's name**, which are listed here under [Objects](https://stardewvalleywiki.com/Modding:Object_data).
 

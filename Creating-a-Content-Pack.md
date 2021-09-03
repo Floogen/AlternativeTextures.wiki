@@ -286,6 +286,11 @@ If you want to give each texture variation a different chance of occurring, then
 
 **Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.
 
+### ChanceWeight
+The `ChanceWeight` property is a decimal value from 0 to 1.0 which determines the likelihood of a texture being selected the object or entity is created. This property is only available if using `ManualVariations`.
+
+Each variation under `ManualVariations` has its own **independent** probability of appearing via `ChanceWeight`. This means if two variations use a `ChanceWeight` of 0.75, then both have a 75% chance of occurring (assuming the vanilla texture isn't picked).
+
 ## Using keywords
 The `Keywords` property is used by the [paint bucket tool](https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool) to allow users to more easily search for specific textures for the selected item.
 

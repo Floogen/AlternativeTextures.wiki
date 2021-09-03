@@ -87,6 +87,15 @@ Some `ItemName` examples:
 * Orange Sapling
 
 &nbsp;
+## Furniture Item Names
+For textures that have a `Type` of `Furniture`: `ItemName` should match exactly to the **furniture's name**, which are listed here under [Data](https://stardewvalleywiki.com/Modding:Furniture_data#Raw_data).
+
+Some `ItemName` examples:
+* Oak Chair
+* Brown Couch
+* World Map
+
+&nbsp;
 ## Giant Crop Item Names
 For textures that have a `Type` of `GiantCrop`: `ItemName` should match exactly to the **product's name**, which are listed here under [Objects](https://stardewvalleywiki.com/Modding:Object_data).
 

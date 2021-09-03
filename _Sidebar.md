@@ -22,7 +22,8 @@
   * [Craftable][craftable_names]
   * [Crop][crop_names]
   * [FruitTree][fruit_tree_names]
-  * [GiantCrop][giant__crop_names]
+  * [Furniture][furniture_names]
+  * [GiantCrop][giant_crop_names]
   * [Grass][grass_name]
   * [ResourceClump][resource_clump_name]
   * [Tree][tree_names]
@@ -50,7 +51,8 @@
 [craftable_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#craftable-item-names
 [crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#crop-item-names
 [fruit_tree_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names
-[giant__crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#giant-crop-item-names
+[furniture_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#fruit-tree-item-names
+[giant_crop_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#giant-crop-item-names
 [grass_name]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#grass-item-names
 [resource_clump_name]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#resource-clump-item-names
 [tree_names]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names#tree-item-names

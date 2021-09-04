@@ -284,7 +284,9 @@ If you want to give each texture variation a different chance of occurring, then
 }
 ```
 
-**Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.
+**Note:** The `Id` field is zero-indexed, meaning the first texture has an `Id` of `0`, the second texture is `1` and so on.
+
+**Additional Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.
 
 ### ChanceWeight
 The `ChanceWeight` property is a decimal value from 0 to 1.0 which determines the likelihood of a texture being selected when the object or entity is created. This property is only available if using `ManualVariations`.

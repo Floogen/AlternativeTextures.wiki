@@ -345,7 +345,7 @@ The `Animation` property allows for custom animation of `Craftable` and `Furnitu
 
 The `Frame` field refers to the "column" to use in the texture, with `0` being the leftmost sprite.
 
-The `Duration` field takes a value in milliseconds, which determines how long that particular frame lasts before going onto the next one.
+The `Duration` field takes a value in milliseconds, which determines how long that particular frame lasts before moving on.
 
 Example `Animation` usage:
 ```jsonc

@@ -343,6 +343,10 @@ Example `ManualVariations` `Keywords` usage:
 ## Using animations
 The `Animation` property allows for custom animation of `Craftable` and `Furniture` objects. Each `Frame` should be an adjacent to the sprite within the texture image file.
 
+The `Frame` field refers to the "column" to use in the texture, with `0` being the leftmost sprite.
+
+The `Duration` field takes a value in milliseconds, which determines how long that particular frame lasts before going onto the next one.
+
 Example `Animation` usage:
 ```jsonc
 {

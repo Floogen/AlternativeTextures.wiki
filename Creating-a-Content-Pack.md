@@ -340,6 +340,102 @@ Example `ManualVariations` `Keywords` usage:
 }
 ```
 
+## Using animations
+The `Animation` property allows for custom animation of `Craftable` and `Furniture` objects. Each `Frame` should be an adjacent to the sprite within the texture image file.
+
+Example `Animation` usage:
+```jsonc
+{
+  "ItemName": "Tree of the Winter Star",
+  "Type": "Furniture",
+  "TextureWidth": 16,
+  "TextureHeight": 32,
+  "Variations": 1,
+  "Animation": [
+    {
+      "Frame": 0,
+      "Duration": 1000
+    },
+    {
+      "Frame": 1,
+      "Duration": 1000
+    },
+    {
+      "Frame": 2,
+      "Duration": 1000
+    }
+  ]
+}
+```
+
+The associated `texture.png` for the above `texture.json`:
+
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Furniture/AnimatedTreeOfTheWinterStar/texture.png)
+
+Manual variations are also capable of utilizing the `Animation` property, so each variation can have its own animation (or not at all).
+
+
+Example `ManualVariations` `Animation` usage:
+```jsonc
+{
+  "ItemName": "Recycling Machine",
+  "Type": "Craftable",
+  "TextureWidth": 16,
+  "TextureHeight": 32,
+  "ManualVariations": [
+    {
+      "Id": 0,
+      "Animation": [
+        {
+          "Frame": 0,
+          "Duration": 500
+        },
+        {
+          "Frame": 1,
+          "Duration": 1500
+        },
+        {
+          "Frame": 2,
+          "Duration": 1500
+        },
+        {
+          "Frame": 3,
+          "Duration": 1500
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Keywords": [ "Blue" ],
+      "Animation": [
+        {
+          "Frame": 0,
+          "Duration": 500
+        },
+        {
+          "Frame": 1,
+          "Duration": 1500
+        },
+        {
+          "Frame": 2,
+          "Duration": 500
+        },
+        {
+          "Frame": 3,
+          "Duration": 1000
+        }
+      ]
+    }
+  ]
+}
+```
+
+The associated `texture_0.png` and `texture_1.png` for the above `texture.json`:
+
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedRecyclingMachine/texture_0.png)
+
+![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedRecyclingMachine/texture_1.png)
+
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/AlternativeTextures/wiki/Examples).
 

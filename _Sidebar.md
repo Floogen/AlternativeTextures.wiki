@@ -32,6 +32,7 @@
 * [Seasons][seasons]
 * [Manual Variations][manual_variations]
 * [Keywords][keywords]
+* [Animations][animations]
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [exceptions]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions
@@ -62,4 +63,5 @@
 [seasons]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons
 [manual_variations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations
 [keywords]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-keywords
+[animations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-animations
 [faq]: https://github.com/Floogen/AlternativeTextures/wiki/FAQ

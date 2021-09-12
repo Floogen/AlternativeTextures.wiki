@@ -41,6 +41,7 @@ The follow types of `Character` are supported:
 * Farm Animals (e.g. sheep, cows, chickens and etc.)
 * Horse
 * Pets (e.g. dog and cat)
+* Monsters (including "dangerous" variants)
 
 ### Exceptions
 For `Character` with `ItemName` of `Baby` and `Toddler`, the following pattern should be used for `ItemName`:

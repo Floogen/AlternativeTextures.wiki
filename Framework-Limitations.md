@@ -14,4 +14,6 @@ These objects **_may eventually_** become supported.
 
 
 ### Texture Height Restriction
-Texture files must be under 16384 pixels, due to native restrictions. This height limit applies to both the `texture.png` file and any split textures (such as `texture_0.png`, `texture_1.png` and so forth). If using split textures, the combined texture heights must not exceed 16384.
+Texture files must be under 16384 pixels, due to native restrictions. This height limit applies to both the `texture.png` file and any split textures (such as `texture_0.png`, `texture_1.png` and so forth).
+
+If using split textures, the combined texture heights must not exceed 16384.

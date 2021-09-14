@@ -138,6 +138,7 @@ Property |  | Description | Default
 `TextureHeight` <sup>[1](#dimensions)</sup> | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
 `Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | `1`
 `ManualVariations` | **Optional** | Overrides `Variations`<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations)  | `N/A`
+`Animation` | **Optional** | A list of frames and durations, which allow for animation.<br/>Only supported for `Furniture` and `Craftable` objects.<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-animations)  | `N/A`
 
 1. <a name="dimensions">`TextureWidth` and `TextureHeight` require the dimensions of the _item being replaced_, which may not exactly match the width or height of `texture.png`.</a><br/>
     a. Sunflowers would have a `TextureWidth` of 96 and a `TextureHeight` of 32.<br/>

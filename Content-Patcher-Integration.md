@@ -113,6 +113,7 @@ The token's structure for AT's tools is slightly different:
 * PaintBucket
 * PaintBrush_Empty
 * PaintBrush_Filled
+* Scissors
 
 Example of a `content.json` which replaces the Paint Bucket sprite with a texture from `alt_paint_bucket.png`:
 ```jsonc

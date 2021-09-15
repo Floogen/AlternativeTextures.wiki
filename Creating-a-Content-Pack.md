@@ -17,7 +17,7 @@ The concept for adding a new texture variation is very similar to replacing a te
 
     a. This image file should be a modified version of the object's existing sprite.
 
-    b. You can use individual split textures (e.g. `texture_1.png`, `texture_2.png`...) rather than a single `texture.png`.
+    b. You can use individual split textures (e.g. `texture_0.png`, `texture_1.png`...) rather than a single `texture.png`.
 
     c. If both split textures files and `texture.png` exist under the same folder, `texture.png` will be used instead.
 
@@ -35,8 +35,8 @@ An Alternative Textures content pack consists of the following structure:
     │
     ├── Suit_Of_Armor
     │   ├── texture.json
-    │   ├── texture_1.png
-    │   └── texture_2.png
+    │   ├── texture_0.png
+    │   └── texture_1.png
     │
     └── Sunflower
         ├── texture.json
@@ -112,8 +112,8 @@ For example:
     │
     ├── Suit_Of_Armor
     │   ├── texture.json
-    │   ├── texture_1.png
-    │   └── texture_2.png
+    │   ├── texture_0.png
+    │   └── texture_1.png
     │
     ├── MiniObelisk_Summer
     │   ├── texture.json
@@ -183,9 +183,9 @@ See the [example pack](https://github.com/Floogen/AlternativeTextures/tree/devel
 The framework normally expects a single `texture.png` that contains all the variations of the particular object for its respective `texture.json`. 
 
 Individual texture files can be used instead of a single file, if the following rules are observed:
-* Each individual texture file must use the naming scheme of `texture_#.png`, where `#` is a number starting from 1.
-* The first split texture variation of an object should always be the name of `texture_1.png`.
-* If you mix both `texture.png` and split textures (i.e. `texture_1.png`), the former will be used instead.
+* Each individual texture file must use the naming scheme of `texture_#.png`, where `#` is a number starting from 0 or 1.
+* The first split texture variation of an object should always be the name of `texture_0.png` or `texture_1.png`.
+* If you mix both `texture.png` and split textures (i.e.`texture_#.png`), the former will be used instead.
 
 See [this example](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Split%20Texture%20Examples/SuitOfArmor) of an object with split texture variation files.
 

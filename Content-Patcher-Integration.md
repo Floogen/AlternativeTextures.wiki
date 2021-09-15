@@ -152,4 +152,4 @@ The framework will sync changes immediately with Content Patcher when using `OnD
 The `OnTimeChange` **is not supported** for the `Update` field.
 
 ### Texture size limitation
-You can only use Content Patcher against alternative textures that are smaller than 16384 pixels in height.
+You can only use Content Patcher against textures that are smaller than 16384 pixels in height. This includes the total height of split textures, such as `texture_0.png`, `texture_1.png` and so forth.

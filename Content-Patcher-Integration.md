@@ -150,3 +150,6 @@ When using Content Patcher to make changes with Alternative Textures, there are 
 The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field.
 
 The `OnTimeChange` **is not supported** for the `Update` field.
+
+### Texture size limitation
+You can only use Content Patcher against alternative textures that are smaller than 16384 pixels in height.

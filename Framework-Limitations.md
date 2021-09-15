@@ -13,7 +13,7 @@ These objects **_may eventually_** become supported.
 * [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
 
 
-### Texture Height Restriction
-Texture files must be under 16384 pixels, due to native restrictions. This height limit applies to both the `texture.png` file and any split textures (such as `texture_0.png`, `texture_1.png` and so forth).
+### Texture Height Restriction (AT v4.0.0+)
+Texture files must be under 16384 pixels in height, due to native restrictions. This height limit applies only to the singular `texture.png` file.
 
-If using split textures, the combined texture heights must not exceed 16384.
+Split textures, such as `texture_0.png`, `texture_1.png` and so forth, do not have this limitation. This means you can bypass the height limitation of 16384 pixels by using split textures opposed to a singular `texture.png`.

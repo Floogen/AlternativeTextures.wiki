@@ -79,6 +79,14 @@ Some `ItemName` examples:
 * Bean Starter
 
 &nbsp;
+## Decoration Item Names
+For textures that have a `Type` of `Decoration `: `ItemName` should match exactly to one of the below values.
+
+Valid `ItemName` for `Decoration ` types:
+* Wallpaper
+* Floor
+
+&nbsp;
 ## Flooring Item Names
 For textures that have a `Type` of `Flooring `: `ItemName` should match exactly to the **item's name**, which are listed here under [Flooring](https://stardewvalleywiki.com/Crafting#Decor).
 

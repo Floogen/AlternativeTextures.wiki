@@ -1,4 +1,4 @@
-The Paint Bucket tool allows for users to change the selected texture for most placed objects, furniture and buildings.
+The Paint Bucket tool allows for users to change the selected texture for most placed objects, furniture, buildings and decorations (wallpapers / floors).
 
 ### Where to purchase
 The Paint Bucket can be purchased from Robin's store.

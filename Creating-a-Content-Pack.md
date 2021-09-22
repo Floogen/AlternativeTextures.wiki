@@ -449,7 +449,6 @@ The optional `Tints` property is used by the framework to determine which overla
 **Note:** `Tints` is only usable for `ManualVariations` and only supports the following `Type` textures:
 * `Crop`
 
-
 Example `Tints` usage:
 ```jsonc
 {

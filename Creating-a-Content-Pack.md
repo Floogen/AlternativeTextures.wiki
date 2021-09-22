@@ -443,6 +443,57 @@ The associated `texture_0.png` and `texture_1.png` for the above `texture.json`:
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedRecyclingMachine/texture_1.png)
 
+## Using keywords
+The optional `Tints` property is used by the framework to determine which overlay to apply to manual variations. It accepts a list of `int[]` values, which the framework will pick from randomly.
+
+Please note `Tints` is only usable for `ManualVariations` and only supports the following `Type` textures:
+* `Crop`
+
+
+Example `Tints` usage:
+```jsonc
+{
+  "ItemName": "Poppy Seeds",
+  "Type": "Crop",
+  "TextureWidth": 112,
+  "TextureHeight": 32,
+  "Variations": 5,
+  "ManualVariations": [
+    {
+      "Id": -1, // Note: -1 is the default vanilla texture. It is not required to give it, though allows user to 
+      "ChanceWeight": 0.9
+    },
+    {
+      "Id": 0,
+      "Tints": [
+        [ 255, 255, 255, 255 ] // Use this color (white) to have the game skip applying a tint to the flower
+      ],
+      "ChanceWeight": 0.1
+    },
+    {
+      "Id": 1,
+      "Tints": [
+        [ 100, 125, 255, 255 ]
+      ],
+      "ChanceWeight": 0.5
+    },
+    {
+      "Id": 2,
+      "ChanceWeight": 0.5
+    },
+    {
+      "Id": 3,
+      "ChanceWeight": 0.5
+    },
+    {
+      "Id": 4,
+      "ChanceWeight": 0.5
+    }
+  ]
+
+```
+
+
 # Next Step
 If you're looking for examples, see the [examples page](https://github.com/Floogen/AlternativeTextures/wiki/Examples).
 

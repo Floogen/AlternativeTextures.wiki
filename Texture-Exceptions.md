@@ -29,3 +29,12 @@ Some buildings use an additional paint mask texture to allow users to "paint" bu
 See the Deluxe Barn from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Buildings/DeluxeBarn):
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Buildings/DeluxeBarn/texture.png)
+
+### Decorations (AT v5.0.0+)
+Textures that utilize the `Decoration` type (wallpapers / floors) must use a `texture.png` that is 256 pixels wide. Additionally, `Decoration` types can't utilize split textures (i.e. `texture_0.png`, `texture_1.png` and so on).
+
+**Note:** These restrictions for the `Decoration` type only apply to versions of AT v5.0.0+ and onward.
+
+See the Wallpaper from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/compat/v1.5.5-beta/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Wallpapers/WoodWall):
+
+![](https://github.com/Floogen/AlternativeTextures/blob/e707485fcaed02123a039ff90b75846f2a76acfd/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Wallpapers/WoodWall/texture.png)

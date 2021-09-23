@@ -82,7 +82,7 @@ Some `ItemName` examples:
 ## Decoration Item Names
 For textures that have a `Type` of `Decoration`: `ItemName` should match exactly to one of the below values.
 
-Valid `ItemName` for `Decoration ` types:
+Valid `ItemName` for `Decoration` types:
 * Wallpaper
 * Floor
 

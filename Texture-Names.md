@@ -2,7 +2,8 @@ Different `ItemName` values are expected depending on the given `Type` value.
 
 This page breakdowns each `Type` with their expected `ItemName` values.
 
-These same rules apply for [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720) and [DGA](https://www.nexusmods.com/stardewvalley/mods/9365) objects.
+These same rules apply for [Json Assets](https://www.nexusmods.com/stardewvalley/mods/1720) and [DGA](https://www.nexusmods.com/stardewvalley/mods/9365) objects, with the following caveat:
+* `ItemName` field should utilize the DGA's full ID, like so: `ExampleAuthor.ExampleDynamicGameAssetItem/TestDGAItem`
 
 ## Building Names
 For textures that have a `Type` of `Building`: `ItemName` should match exactly to the building's file name _in most cases_.

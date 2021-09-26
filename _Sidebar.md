@@ -34,6 +34,7 @@
 * [Manual Variations][manual_variations]
 * [Keywords][keywords]
 * [Animations][animations]
+* [Tints][tints]
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [exceptions]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions
@@ -66,4 +67,5 @@
 [manual_variations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations
 [keywords]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-keywords
 [animations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-animations
+[tints]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-tints
 [faq]: https://github.com/Floogen/AlternativeTextures/wiki/FAQ

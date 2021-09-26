@@ -445,7 +445,7 @@ The associated `texture_0.png` and `texture_1.png` for the above `texture.json`:
 
 **Note:** Torches aren't currently supported for animations.
 
-## Using keywords
+## Using tints
 The optional `Tints` property is used by the framework to determine which overlay to apply to manual variations. It accepts a list of `int[]` values, which the framework will pick from randomly.
 
 **Note:** `Tints` is only usable for `ManualVariations` and only supports the following `Type` textures:

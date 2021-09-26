@@ -443,6 +443,8 @@ The associated `texture_0.png` and `texture_1.png` for the above `texture.json`:
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedRecyclingMachine/texture_1.png)
 
+**Note:** Torches aren't currently supported for animations.
+
 ## Using keywords
 The optional `Tints` property is used by the framework to determine which overlay to apply to manual variations. It accepts a list of `int[]` values, which the framework will pick from randomly.
 

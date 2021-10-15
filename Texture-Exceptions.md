@@ -35,6 +35,8 @@ Textures that utilize the `Decoration` type (wallpapers / floors) must use a `te
 
 **Note:** These restrictions for the `Decoration` type only apply to versions of AT v5.0.0+ and onward.
 
+**Additional Note:** The 256 pixel width applies only to the image file, not the `texture.json`. This means you should still use the normal `TextureWidth` within `texture.json`.
+
 See the Wallpaper from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/compat/v1.5.5-beta/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Wallpapers/WoodWall):
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/e707485fcaed02123a039ff90b75846f2a76acfd/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Wallpapers/WoodWall/texture.png)

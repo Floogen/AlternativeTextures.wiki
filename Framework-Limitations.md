@@ -19,7 +19,7 @@ Texture files must be under 16384 pixels in height, due to native restrictions. 
 Split textures, such as `texture_0.png`, `texture_1.png` and so forth, do not have this limitation. This means you can bypass the height limitation of 16384 pixels by using split textures opposed to a singular `texture.png`.
 
 ### Decoration Texture Width Requirement (AT v5.0.0+)
-When making an alternative texture for `Decoration` types (wallpapers / floors), the texture file must have a width of 256 pixels. This is due to how changes were made within Stardew Valley itself to support custom wallpapers and floors.
+When making an alternative texture for `Decoration` types (wallpapers / floors), the texture file must have a width of 256 pixels. This is due to changes that were made within Stardew Valley itself to support custom wallpapers and floors.
 
 **Note:** These restrictions for the `Decoration` type only apply to versions of AT v5.0.0+ and onward.
 

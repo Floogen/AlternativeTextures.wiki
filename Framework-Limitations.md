@@ -23,5 +23,7 @@ When making an alternative texture for `Decoration` types (wallpapers / floors),
 
 **Note:** These restrictions for the `Decoration` type only apply to versions of AT v5.0.0+ and onward.
 
+**Additional Note:** The 256 pixel width applies only to the image file, not the `texture.json`. This means you should still use the normal `TextureWidth` within `texture.json`.
+
 See the decoration section under [Texture Exceptions](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions#decorations-at-v500).
 

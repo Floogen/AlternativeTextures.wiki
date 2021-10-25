@@ -444,7 +444,7 @@ The associated `texture_0.png` and `texture_1.png` for the above `texture.json`:
 ![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedRecyclingMachine/texture_1.png)
 
 ### Animation Exceptions
-Some objects are supported for animations, which are listed below:
+Some objects are not supported for animations, which are listed below:
 * Torch
 
 ## Using tints

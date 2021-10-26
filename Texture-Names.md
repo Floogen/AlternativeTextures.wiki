@@ -13,6 +13,8 @@ Some `ItemName` examples:
 * Junimo Hut
 * Desert Obelisk
 * Deluxe Barn
+* Farmhouse_0
+* Farmhouse_0
 
 &nbsp;
 ## Bush Item Names

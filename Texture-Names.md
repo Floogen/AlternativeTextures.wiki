@@ -14,7 +14,10 @@ Some `ItemName` examples:
 * Desert Obelisk
 * Deluxe Barn
 * Farmhouse_0
-* Farmhouse_0
+* Farmhouse_1
+
+### A Note on Farmhouse
+Farmhouse must be suffixed by `_#`, as seen in the example above. `Farmhouse_0` represents the default starting house, while `Farmhouse_3` represents the final house upgrade.
 
 &nbsp;
 ## Bush Item Names

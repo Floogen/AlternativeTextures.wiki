@@ -271,10 +271,11 @@ If you want to give each texture variation a different chance of occurring, then
   "ManualVariations": [
     {
       "Id": -1, // Note: -1 is the default vanilla texture. It is not required, but it allows better control of when the vanilla texture appears
-      "ChanceWeight": 0.9
+      "ChanceWeight": 0.9  // This is an optional value which determines the chance of this variation appearing (see details below)
     },
     {
       "Id": 0,
+      "Name": "Custom Name Here", // This is an optional value which overrides how the framework displays its name (see details below)
       "ChanceWeight": 0.1
     },
     {
@@ -288,6 +289,11 @@ If you want to give each texture variation a different chance of occurring, then
 **Note:** The `Id` field is zero-indexed, meaning the first texture has an `Id` of `0`, the second texture is `1` and so on.
 
 **Additional Note:** If you specify an `Id` of -1, you can override the probability of the vanilla texture being chosen.
+
+### Name
+The optional `Name` property is a text value which will override how the texture's name is displayed in the various UI's available in the framework (Paint Bucket, Scissors).
+
+If the property is not given, the framework will display the name as the content pack's UniqueID and the texture's variation (i.e. it'll be displayed as `UniqueID -> Variation #`).
 
 ### ChanceWeight
 The optional `ChanceWeight` property is a decimal value from 0 to 1.0 which determines the likelihood of a texture being selected when the object or entity is created. This property is only available if using `ManualVariations`.

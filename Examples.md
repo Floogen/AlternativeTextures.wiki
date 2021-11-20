@@ -1,1 +1,1 @@
-[See the example pack here.](https://github.com/Floogen/LivelyHair/tree/development/LivelyHair/Examples/%5BLH%5D%20Example%20Pack)
+[See the example pack here.](https://github.com/Floogen/AlternativeTextures/tree/stable/AlternativeTextures/Examples)

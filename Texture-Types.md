@@ -8,6 +8,7 @@ Property | Description
 ------------ | -------------
 `Character` | [Animals](https://stardewvalleywiki.com/Animals) and [Children](https://stardewvalleywiki.com/Children).
 `Craftable` | [Placeable Craftables](https://stardewvalleywiki.com/Crafting), such as [Fences](https://stardewvalleywiki.com/Crafting#Fences).
+`Decoration` | [Wallpapers](https://stardewvalleywiki.com/Wallpaper) and [Floors](https://stardewvalleywiki.com/Flooring).
 `Grass` | [Grass](https://stardewvalleywiki.com/Grass).
 `Tree` | [Trees](https://stardewvalleywiki.com/Trees).
 `Flooring` | [Flooring](https://stardewvalleywiki.com/Crafting#Decor).

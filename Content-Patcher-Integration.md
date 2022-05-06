@@ -5,25 +5,7 @@ Alternative Textures integrates with Content Patcher by creating [dynamic tokens
 **Note:** Using Content Patcher along with Alternative Textures requires a fair bit of understanding of both mods and this part of the Wiki assumes you are familiar with them. If you are not, please read over the [Creating a Content Pack](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack) and Content Patcher's [Author Guide](https://github.com/Pathoschild/StardewMods/blob/develop/ContentPatcher/docs/author-guide.md) before proceeding.
 
 ## Important - Enabling Texture For Tracking
-To enable your `texture.png` to be editable by Content Patcher, you must ensure that the `texture.json` has the `EnableContentPatcherCheck` set to `true`.
-
-See the below example:
-```jsonc
-{
-  "ItemName": "Mini-Obelisk",
-  "Type": "Craftable",
-  "Seasons": [ "Summer", "Fall" ],
-  "EnableContentPatcherCheck": true,
-  "Keywords": [ "Test" ],
-  "TextureWidth": 16,
-  "TextureHeight": 32,
-  "Variations": 28
-}
-```
-
-Failing to set `EnableContentPatcherCheck` to `true` will result in Content Patcher's changes not being detected by Alternative Textures.
-
-**Note:** Only enable `EnableContentPatcherCheck` for textures you are using Content Patcher on. Enabling on all `texture.json` **is not recommended**, as it has adverse effects on the loading time while changing locations in-game.
+Since SMAPI v3.14.0+, the `EnableContentPatcherCheck` property is no longer required for patch detection. All Content Patcher patches against Alternative Textures will be passively detected.
 
 ## Using Content Patcher
 To utilize Content Patcher, you'll need to first make a content pack for Content Patcher with a required dependency on Alternative Textures.
@@ -147,9 +129,7 @@ Example of a `content.json` which replaces the Paint Bucket sprite with a textur
 When using Content Patcher to make changes with Alternative Textures, there are a few things to keep in mind.
 
 #### Update rates
-The framework will sync changes immediately with Content Patcher when using `OnDayStart` or `OnLocationChange` for the `Update` field.
-
-The `OnTimeChange` **is not supported** for the `Update` field.
+The framework will sync changes immediately with Content Patcher when using `OnDayStart`, `OnLocationChange` or `OnTimeChange` for the `Update` field.
 
 ### Texture size limitation
 You can only use Content Patcher against textures that are smaller than 16384 pixels in height. This includes the total height of split textures, such as `texture_0.png`, `texture_1.png` and so forth.

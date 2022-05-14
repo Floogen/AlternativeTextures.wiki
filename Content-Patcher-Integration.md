@@ -81,9 +81,21 @@ Notice the `"Target"` property is set to: `{{PeacefulEnd.AlternativeTextures/Tex
 This is the dynamic token created by the framework to enable Content Patcher to target a `texture.png`. In this particular example, the Alternative Textures token is targeting the `ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk` summer texture (from the [example pack](https://github.com/Floogen/AlternativeTextures/tree/development/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/MiniObelisk)).
 
 The token's structure is as follows:
-`{{PeacefulEnd.AlternativeTextures/Textures:ALTERNATIVE_TEXTURES_MANIFEST_UNIQUE_ID.ItemName_Season}}`
+`{{PeacefulEnd.AlternativeTextures/Textures:ALTERNATIVE_TEXTURES_MANIFEST_UNIQUE_ID.ItemName_[Season]_[Variation]}}`
 
-**Note:** The input value `ALTERNATIVE_TEXTURES_MANIFEST_UNIQUE_ID.ItemName_Season` should be the manifest unique ID of the Alternative Textures content pack, _not_ the Content Patcher manifest.
+**Note:** Season and Variation are optional, though if Season is given then it must be before Variation.
+
+**Secondary Note:** The input value `ALTERNATIVE_TEXTURES_MANIFEST_UNIQUE_ID.ItemName_[Season]_[Variation]` should be the manifest unique ID of the Alternative Textures content pack, _not_ the Content Patcher manifest.
+
+### More Token Examples
+Default variation token:
+`PeacefulEnd.AlternativeTextures/Textures:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk`
+
+Second variation token (variations are zero-indexed):
+`PeacefulEnd.AlternativeTextures/Textures:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk_1`
+
+Seasonal variation token:
+`PeacefulEnd.AlternativeTextures/Textures:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk_Summer_2`
 
 ## Modifying Alternative Texture's Tool Sprites
 The frameworks tools are also available to be edited, should you want to utilize a Content Patcher pack to modify them.

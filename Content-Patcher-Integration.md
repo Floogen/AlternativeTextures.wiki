@@ -94,8 +94,10 @@ Default variation token:
 Second variation token (variations are zero-indexed):
 `PeacefulEnd.AlternativeTextures/Textures:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk_1`
 
-Seasonal variation token:
+Seasonal third variation token:
 `PeacefulEnd.AlternativeTextures/Textures:ExampleAuthor.ExampleAlternativeTexturesPack.Mini-Obelisk_Summer_2`
+
+**Note:** Variations are zero-indexed, meaning 0 is the first variation.
 
 ## Modifying Alternative Texture's Tool Sprites
 The frameworks tools are also available to be edited, should you want to utilize a Content Patcher pack to modify them.

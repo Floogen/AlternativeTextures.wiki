@@ -8,9 +8,3 @@ The Paint Bucket can be purchased from Robin's store.
 ### How to use
 Simply left click on a supported item (if it has textures available for the current season).
 ![](https://imgur.com/A4VDgxi.png)
-
-
-### Objects not supported by the Paint Bucket
-* Crops
-* Giant Crops
-* Grass

@@ -6,6 +6,7 @@ These are the current supported `Types` values:
 
 Property | Description
 ------------ | -------------
+`Building` | [Buildings](https://stardewvalleywiki.com/Buildings).
 `Character` | [Animals](https://stardewvalleywiki.com/Animals) and [Children](https://stardewvalleywiki.com/Children).
 `Craftable` | [Placeable Craftables](https://stardewvalleywiki.com/Crafting), such as [Fences](https://stardewvalleywiki.com/Crafting#Fences).
 `Decoration` | [Wallpapers](https://stardewvalleywiki.com/Wallpaper) and [Floors](https://stardewvalleywiki.com/Flooring).

@@ -10,7 +10,7 @@ These objects **_may eventually_** become supported.
 * [Bigger Craftables](https://www.nexusmods.com/stardewvalley/mods/7530)
 * [Content Patcher Animations](https://www.nexusmods.com/stardewvalley/mods/3853)
 * ~~[Crafted Paths](https://stardewvalleywiki.com/Crafting#Decor)~~ - Supported in v1.1.0+
-* [Woodchipper](https://stardewvalleywiki.com/Wood_Chipper)
+* ~~[Wood Chipper](https://stardewvalleywiki.com/Wood_Chipper)~~ - Supported in v6.7.0+
 
 
 ### Texture Height Restriction (AT v4.0.0+)

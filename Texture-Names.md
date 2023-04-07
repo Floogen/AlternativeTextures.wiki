@@ -20,6 +20,7 @@ Some `ItemName` examples:
 ### A Note on Farmhouse
 Farmhouse must be suffixed by `_#`, as seen in the example above. `Farmhouse_0` represents the default starting house, while `Farmhouse_3` represents the final house upgrade.
 
+
 ### A Note on Mailbox
 Mailbox textures can only be applied to the main player's mailbox and the Ginger Island mailbox. Cabin mailboxes are not supported, as their mailbox sprite is directly attached to the cabin's texture.
 

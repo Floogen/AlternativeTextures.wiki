@@ -131,7 +131,7 @@ An overview of the required properties for `texture.json`:
 Property |  | Description | Default
 ------------ | ------------- | ------------- | -------------
 `ItemName` | **Optional <sup>[1](#naming)</sup>** | Name of the item which **must match exactly** to the item's name.<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names) | `N/A`
-`CollectiveNames` | **Optional <sup>[1](#naming)</sup>** | List of `ItemName` which allows for multiple items to be associated to the texture.<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Names) | `[]`
+`CollectiveNames` | **Optional <sup>[1](#naming)</sup>** | List of `ItemName` which allows for multiple items to be associated to the texture.<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-collective-textures) | `[]`
 `Type` | **Required** | The type of the item (e.g. `Crop` for crops, `Craftable` for chests)<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types) | `N/A`
 `Keywords` | **Optional** | Used by [paint bucket's](https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool) search function to allow for easier searching of specific textures| `["UNIQUEID"]`
 `Seasons` | **Optional** | The specific seasons for the textures to appear (leaving blank will allow for all seasons)<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons) | `[]`

@@ -501,7 +501,48 @@ Example `Tints` usage:
       "ChanceWeight": 0.5
     }
   ]
+}
+```
 
+## Using collective textures
+The `CollectiveNames` property can be used in place of `ItemName` to allow textures to be usable across multiple objects.
+
+**Note:** Items listed in `CollectiveNames` should be of the same size to avoid any display issues.
+
+Example `CollectiveNames` usage, which makes a texture available to all vanilla chairs:
+```jsonc
+{
+  "CollectiveNames": [
+    "Oak Chair",
+    "Walnut Chair",
+    "Birch Chair",
+    "Mahogany Chair",
+    "Red Diner Chair",
+    "Blue Diner Chair",
+    "Breakfast Chair",
+    "Pink Office Chair",
+    "Purple Office Chair",
+    "Green Office Stool",
+    "Orange  Office Stool",
+    "Dark Throne",
+    "Dining Chair",
+    "Green Plush Seat",
+    "Pink Plush Seat",
+    "Winter Chair",
+    "Groovy Chair",
+    "Cute Chair",
+    "Stump Chair",
+    "Metal Chair",
+    "Green Stool",
+    "Blue Stool",
+    "King Chair",
+    "Crystal Chair"
+  ],
+  "Type": "Furniture",
+  "TextureWidth": 48,
+  "TextureHeight": 64,
+  "Variations": 2
+}
 ```
 
 

@@ -36,6 +36,7 @@
 * [Keywords][keywords]
 * [Animations][animations]
 * [Tints][tints]
+* [Collective Textures][collective_textures]
 
 [content_pack]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack
 [exceptions]: https://github.com/Floogen/AlternativeTextures/wiki/Texture-Exceptions
@@ -70,4 +71,5 @@
 [keywords]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-keywords
 [animations]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-animations
 [tints]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-tints
+[collective_textures]: https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-collective-textures
 [faq]: https://github.com/Floogen/AlternativeTextures/wiki/FAQ

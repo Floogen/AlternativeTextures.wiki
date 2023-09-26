@@ -29,7 +29,16 @@ Mailbox textures can only be applied to the main player's mailbox and the Ginger
 For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.
 
 Valid `ItemName` for `Bush` types:
+* Small
+* Medium
+* Town
 * Tea
+* Walnut
+
+### A Note on Bushes
+The `Town` bush is for bushes that spawn within the town and do not grow berries.
+
+The `Walnut` bush is for bushes that spawn Golden Walnuts within Ginger Island.
 
 &nbsp;
 ## Character Names

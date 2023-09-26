@@ -10,6 +10,6 @@ Right click on a supported item to open up a menu to select which textures to ra
 
 Left click (or hold left click) to apply the textures randomly, within the defined radius.
 
-### Objects not supported by the Paint Brush
+### Objects not supported by the Spray Can
 * Characters (such as NPCs, farm animals, monsters)
 * Buildings

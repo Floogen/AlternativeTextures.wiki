@@ -509,6 +509,7 @@ Property | Description
 ```
 
 The associated `texture.png` for the above `texture.json`:
+
 ![](https://github.com/Floogen/AlternativeTextures/blob/compatibility/v1.6-alpha/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedCask/texture.png)
 
 ### Animation Exceptions

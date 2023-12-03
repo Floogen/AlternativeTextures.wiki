@@ -451,6 +451,66 @@ The associated `texture_0.png` and `texture_1.png` for the above `texture.json`:
 
 ![](https://github.com/Floogen/AlternativeTextures/blob/stable/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedRecyclingMachine/texture_1.png)
 
+### Filtering Frames With FrameType
+Frames can be filtered to only play when certain conditions are true.
+
+The full list of `FrameTypes` are as follows:
+Property | Description
+------------ | -------------
+`Default` | Always plays
+`MachineIdle` | Plays when the machine is idle (i.e. when the machine is not processing items).<br/>Only applicable to machines.
+`MachineActive` | Plays when the machine is active (i.e. when the machine is processing items).<br/>Only applicable to machines.
+
+```jsonc
+{
+  "ItemName": "Cask",
+  "Type": "Craftable",
+  "TextureWidth": 16,
+  "TextureHeight": 32,
+  "ManualVariations": [
+    {
+      "Id": 0,
+      "Animation": [
+        {
+          "Frame": 0,
+          "Duration": 500,
+          "Type": "Default"
+        },
+        {
+          "Frame": 1,
+          "Duration": 500,
+          "Type": "MachineActive"
+        },
+        {
+          "Frame": 2,
+          "Duration": 500,
+          "Type": "MachineActive"
+        },
+        {
+          "Frame": 3,
+          "Duration": 500,
+          "Type": "MachineActive"
+        },
+        {
+          "Frame": 4,
+          "Duration": 500,
+          "Type": "MachineIdle"
+        },
+        {
+          "Frame": 5,
+          "Duration": 500,
+          "Type": "MachineIdle"
+        }
+      ]
+    }
+  ]
+}
+
+```
+
+The associated `texture.png` for the above `texture.json`:
+![](https://github.com/Floogen/AlternativeTextures/blob/compatibility/v1.6-alpha/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/Textures/Craftables/AnimatedCask/texture.png)
+
 ### Animation Exceptions
 Some objects are not supported for animations, which are listed below:
 * Torch

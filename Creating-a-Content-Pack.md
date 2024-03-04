@@ -584,7 +584,7 @@ Example `CollectiveNames` usage, which makes a texture available to all vanilla 
     "Pink Office Chair",
     "Purple Office Chair",
     "Green Office Stool",
-    "Orange  Office Stool",
+    "Orange Office Stool",
     "Dark Throne",
     "Dining Chair",
     "Green Plush Seat",

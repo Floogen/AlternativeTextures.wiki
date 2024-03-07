@@ -568,7 +568,7 @@ Example `Tints` usage:
 ## Using collective textures
 The `CollectiveNames` or `CollectiveIds` property can be used in place of `ItemName` and `ItemId` respectively to allow textures to be usable across multiple objects.
 
-**Note:** Items listed in `CollectiveNames` should be of the same size to avoid any display issues.
+**Note:** Items listed in `CollectiveNames` and `CollectiveIds` should be of the same size to avoid any display issues.
 
 Example `CollectiveNames` usage, which makes a texture available to all vanilla chairs:
 ```jsonc

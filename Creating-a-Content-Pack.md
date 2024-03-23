@@ -134,7 +134,6 @@ Property |  | Description | Default
 `ItemId` | **Optional<sup>[1](#naming)</sup>** | Id of the item which **must match exactly** to the item's ID.<br/>[See this page for more details](https://stardewvalleywiki.com/Modding:Migrate_to_Stardew_Valley_1.6#Custom_items) | `N/A`
 `CollectiveNames` | **Optional<sup>[1](#naming)</sup>** | List of `ItemName` which allows for multiple items to be associated to the texture.<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-collective-textures) | `[]`
 `CollectiveIds` | **Optional<sup>[1](#naming)</sup>** | List of `ItemId` which allows for multiple items to be associated to the texture.<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-collective-textures) | `[]`
-`IgnoreBuildingColorMask` | **Optional** | If set to true, the framework will ignore the paint mask texture required for certain buildings.<br/> Only applicable to `Type.Building`. | `N/A`
 `Type` | **Required** | The type of the item (e.g. `Crop` for crops, `Craftable` for chests)<br/>[See this page for more details](https://github.com/Floogen/AlternativeTextures/wiki/Texture-Types) | `N/A`
 `Keywords` | **Optional** | Used by [paint bucket's](https://github.com/Floogen/AlternativeTextures/wiki/Paint-Bucket-Tool) search function to allow for easier searching of specific textures| `["UNIQUEID"]`
 `Seasons` | **Optional** | The specific seasons for the textures to appear (leaving blank will allow for all seasons)<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-seasons) | `[]`
@@ -143,6 +142,7 @@ Property |  | Description | Default
 `Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | `1`
 `ManualVariations` | **Optional** | Overrides `Variations`<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations)  | `N/A`
 `Animation` | **Optional** | A list of frames and durations, which allow for animation.<br/>Only supported for `Furniture` and `Craftable` objects.<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-animations)  | `N/A`
+`IgnoreBuildingColorMask` | **Optional** | If set to true, the framework will ignore the paint mask texture required for certain buildings.<br/> Only applicable to `Type.Building`. | `N/A`
 
 1. <a name="naming">`ItemName`, `ItemId`, `CollectiveNames` **or** `CollectiveIds` must be given for the texture to be valid.</a><br/>
 2. <a name="dimensions">`TextureWidth` and `TextureHeight` require the dimensions of the _item being replaced_, which may not exactly match the width or height of `texture.png`.</a><br/>

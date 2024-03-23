@@ -25,6 +25,10 @@ Farmhouse must be suffixed by `_#`, as seen in the example above. `Farmhouse_0` 
 ### A Note on Mailbox
 Mailbox textures can only be applied to the main player's mailbox and the Ginger Island mailbox. Cabin mailboxes are not supported as their mailbox sprite are directly attached to the cabin's texture.
 
+
+### A Note on Paint Masks
+If a building has a paint mask, it is usually required to include it in the texture file. However, the paint mask can be omitted if the `IgnoreBuildingColorMask` property is set to `true`.
+
 &nbsp;
 ## Bush Item Names
 For textures that have a `Type` of `Bush`: `ItemName` should match exactly to one of the below values.

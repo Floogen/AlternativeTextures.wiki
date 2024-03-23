@@ -27,7 +27,7 @@ Mailbox textures can only be applied to the main player's mailbox and the Ginger
 
 
 ### A Note on Paint Masks
-If a building has a paint mask, then it is required to include the mask within the texture file. However, the paint mask can be omitted if the `IgnoreBuildingColorMask` property is set to `true`.
+If a building has a paint mask, then it is required to include the mask within the texture file. The paint mask can only be omitted if the `IgnoreBuildingColorMask` property is set to `true`.
 
 &nbsp;
 ## Bush Item Names

@@ -140,6 +140,7 @@ Property |  | Description | Default
 `TextureWidth` <sup>[2](#dimensions)</sup> | **Required** | Width of the texture in pixels<br/>**Note:** This is the width of the item's vanilla texture, which may not match to `texture.png`'s width | `N/A`
 `TextureHeight` <sup>[2](#dimensions)</sup> | **Required** | Height of the texture in pixels<br/>**Note:** This is the height of the item's vanilla texture, which may not match to `texture.png`'s height | `N/A`
 `Variations` | **Required** | The number of variations within `textures.png` (i.e. rows of variations)<br/>Required if not using `ManualVariations` | `1`
+`DefaultVariation` | **Optional** | If specified, the framework will always use the given variation when randomly selecting from this pack.<br/>Overrides `ChanceWeight` for `ManualVariations`.  | `N/A`
 `ManualVariations` | **Optional** | Overrides `Variations`<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-manual-variations)  | `N/A`
 `Animation` | **Optional** | A list of frames and durations, which allow for animation.<br/>Only supported for `Furniture` and `Craftable` objects.<br/>[See this section for more details](https://github.com/Floogen/AlternativeTextures/wiki/Creating-a-Content-Pack#using-animations)  | `N/A`
 `IgnoreBuildingColorMask` | **Optional** | If set to true, the framework will ignore the paint mask texture required for certain buildings.<br/> Only applicable to `Type.Building`. | `N/A`

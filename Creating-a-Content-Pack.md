@@ -7,7 +7,7 @@ The concept for adding a new texture variation is very similar to replacing a te
 
 ### TL;DR Edition
 1. Create a parent folder with the content pack's name.
-2. Create and fill in `manifest.json` as a [content pack](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest).
+2. Create and fill in `manifest.json` as a [content pack](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest).
 3. Create a `Textures` folder, add it under the content pack's main folder.
 4. Create a sub-folder under `Textures` with the name of the object
 
@@ -49,7 +49,7 @@ If this is your first time creating a content pack, it may be useful to read the
 # First Steps
 The first step to making your content pack is to create a top level folder with the name of your content pack. For example: `[AT] Example Pack`.
 
-After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewcommunitywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/AlternativeTextures/blob/098e957e5861c4e456cdec2d57fc513a8ce41c5c/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/manifest.json) as a reference.
+After that, you'll want to create the `manifest.json` file under that folder. Detailed instructions can be found on the [Stardew Valley Wiki](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Manifest). Additionally, you can check out the [example manifest.json](https://github.com/Floogen/AlternativeTextures/blob/098e957e5861c4e456cdec2d57fc513a8ce41c5c/AlternativeTextures/Examples/%5BAT%5D%20Example%20Pack/manifest.json) as a reference.
 
 For example:
 ```
